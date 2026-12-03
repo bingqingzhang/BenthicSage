@@ -21,9 +21,12 @@ Splits are isolated by scene (survey site, video or shooting day): no site appea
 | Item | Where |
 |---|---|
 | Code | this repository (Apache-2.0) |
-| Dataset: records, task files, splits, images, raw predictions | [`bingqingzhang/Benthic-VLBench`](https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench) |
-| BenthicSage Qwen3.5-9B, merged bf16 weights | `bingqingzhang/BenthicSage-Qwen3.5-9B` |
-| BenthicSage LoRA adapters: Qwen3.5-4B, Qwen3.5-9B, InternVL3.5-8B, Qwen3.8-27B | `bingqingzhang/BenthicSage-<model>-LoRA` |
+| Dataset: records, task files, splits, images, raw predictions | [bingqingzhang/Benthic-VLBench](https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench) |
+| BenthicSage Qwen3.5-9B, merged bf16 weights | [bingqingzhang/BenthicSage-Qwen3.5-9B](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B) |
+| BenthicSage Qwen3.5-4B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA) |
+| BenthicSage Qwen3.5-9B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.5-9B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B-LoRA) |
+| BenthicSage InternVL3.5-8B, LoRA adapter | [bingqingzhang/BenthicSage-InternVL3.5-8B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-InternVL3.5-8B-LoRA) |
+| BenthicSage Qwen3.8-27B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.8-27B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.8-27B-LoRA) |
 
 ## Installation
 
