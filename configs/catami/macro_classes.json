@@ -1,0 +1,164 @@
+{
+ "benthicnet": {
+  "fine": [
+   {
+    "chain": "Biota > Ascidians > Unstalked",
+    "code": "35000901"
+   },
+   {
+    "chain": "Biota > Bacterial mats > Cyanobacteria",
+    "code": "70000901"
+   },
+   {
+    "chain": "Biota > Cnidaria > Colonial anemones",
+    "code": "11500901"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Black & Octocorals > Encrusting",
+    "code": "11168919"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Black & Octocorals > Fan (2D)",
+    "code": "11168912"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Branching",
+    "code": "11290912"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Corymbose",
+    "code": "11290910"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Digitate",
+    "code": "11290909"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Encrusting",
+    "code": "11290908"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Foliose / plate",
+    "code": "11290907"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Massive",
+    "code": "11290906"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Solitary",
+    "code": "11290901"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Staghorn",
+    "code": "11290913"
+   },
+   {
+    "chain": "Biota > Cnidaria > Corals > Stony corals > Sub-massive",
+    "code": "11290905"
+   },
+   {
+    "chain": "Biota > Cnidaria > Hydrocorals",
+    "code": "11077000"
+   },
+   {
+    "chain": "Biota > Cnidaria > True anemones",
+    "code": "11229000"
+   },
+   {
+    "chain": "Biota > Crustacea > Barnacles",
+    "code": "27500000"
+   },
+   {
+    "chain": "Biota > Macroalgae > Articulated calcareous",
+    "code": "80300911"
+   },
+   {
+    "chain": "Biota > Macroalgae > Encrusting",
+    "code": "80300926"
+   },
+   {
+    "chain": "Biota > Macroalgae > Erect coarse branching",
+    "code": "80300903"
+   },
+   {
+    "chain": "Biota > Macroalgae > Erect fine branching",
+    "code": "80300907"
+   },
+   {
+    "chain": "Biota > Macroalgae > Filamentous / filiform",
+    "code": "80300930"
+   },
+   {
+    "chain": "Biota > Macroalgae > Laminate",
+    "code": "80300918"
+   },
+   {
+    "chain": "Biota > Macroalgae > Large canopy-forming",
+    "code": "80300901"
+   },
+   {
+    "chain": "Biota > Seagrasses > Elliptical leaves",
+    "code": "63600902"
+   },
+   {
+    "chain": "Biota > Seagrasses > Strap-like leaves",
+    "code": "63600903"
+   },
+   {
+    "chain": "Biota > Sponges > Crusts > Encrusting",
+    "code": "10000902"
+   },
+   {
+    "chain": "Biota > Sponges > Cup-likes",
+    "code": "10000909"
+   },
+   {
+    "chain": "Biota > Sponges > Erect forms",
+    "code": "10000912"
+   },
+   {
+    "chain": "Biota > Sponges > Massive forms",
+    "code": "10000903"
+   }
+  ],
+  "major": [
+   {
+    "chain": "Biota > Ascidians",
+    "code": "35000000"
+   },
+   {
+    "chain": "Biota > Bacterial mats",
+    "code": "72000901"
+   },
+   {
+    "chain": "Biota > Cnidaria",
+    "code": "11500000"
+   },
+   {
+    "chain": "Biota > Crustacea",
+    "code": "27000000"
+   },
+   {
+    "chain": "Biota > Macroalgae",
+    "code": "80300000"
+   },
+   {
+    "chain": "Biota > Seagrasses",
+    "code": "63600901"
+   },
+   {
+    "chain": "Biota > Sponges",
+    "code": "10000000"
+   },
+   {
+    "chain": "Physical > Substrate > Consolidated (hard)",
+    "code": "82001001"
+   },
+   {
+    "chain": "Physical > Substrate > Unconsolidated (soft)",
+    "code": "82001005"
+   }
+  ]
+ }
+}

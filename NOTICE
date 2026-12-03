@@ -1,0 +1,9 @@
+BenthicSage
+Copyright 2026 The BenthicSage Authors
+
+This product uses LLaMA-Factory (https://github.com/hiyouga/LLaMA-Factory), licensed under the Apache License 2.0,
+as an unmodified dependency. Two parts of this repository are taken from it:
+
+- benthicsage/train.py: the "intern_vl_nosystem" chat template is LLaMA-Factory's "intern_vl" template with its
+  default system prompt removed.
+- configs/train/ds_z3_config.json: LLaMA-Factory's examples/deepspeed/ds_z3_config.json, unchanged.

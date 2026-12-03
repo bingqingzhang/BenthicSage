@@ -1,0 +1,13 @@
+# Closed zero-shot model on Benthic-VLBench (systems z*-vlb_gpt62_sol).
+# Run with python -m benthicsage.api; the key is read only from the OPENROUTER_API_KEY environment variable.
+# Every key under `params` must be in the model's OpenRouter supported_parameters (checked before a run).
+# The endpoint takes no temperature.
+key: gpt62_sol
+base_url: https://openrouter.ai/api/v1
+served_model_name: openai/gpt-6.2-sol  # canonical openai/gpt-6.2-sol-20261117 (2026-11-27)
+provider_slug: openai
+reasoning_effort: medium
+reasoning_tokens: 8192
+params:
+  seed: 42
+timeout: 600

@@ -1,0 +1,11 @@
+# Merge the BenthicSage Qwen3.5-4B LoRA adapter into its base model (bf16), as used for evaluation.
+# python -m benthicsage.train export configs/merge/vlb_q35_4b.yaml
+model_name_or_path: Qwen/Qwen3.5-4B
+adapter_name_or_path: saves/vlb_q35_4b
+template: qwen3_5
+finetuning_type: lora
+trust_remote_code: true
+export_dir: saves/vlb_q35_4b/merged
+export_size: 5
+export_device: cpu
+export_legacy_format: false

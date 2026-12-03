@@ -1,0 +1,251 @@
+# Rule (benthicsage.cover REGION_RULE): lon 110-160 and lat <= -10: Temperate Australia if lat < -28 else Tropical Australia; lon 40-100: Indian Ocean; lon -100 to 40: Atlantic and Central America; lat > 45: Temperate NE Pacific; else Tropical Pacific islands
+survey,lat,lon,region,images
+20191020_Broughton_Island,-32.574,152.461,Temperate Australia,1179
+20191024_Seal_Rocks,-32.468,152.651,Temperate Australia,280
+20200616_Seal_Rocks,-32.439,152.627,Temperate Australia,715
+20200812_Seal_Rocks,-32.468,152.638,Temperate Australia,1318
+Batemans201011,-35.783,150.29,Temperate Australia,1261
+Batemans201211,-35.742,150.279,Temperate Australia,301
+Batemans201411,-35.782,150.26,Temperate Australia,781
+CatlinSeaview_ATL_ABW,12.469,-69.983,Atlantic and Central America,4
+CatlinSeaview_ATL_AIA,18.22,-63.067,Atlantic and Central America,60
+CatlinSeaview_ATL_BES,13.025,-67.444,Atlantic and Central America,55
+CatlinSeaview_ATL_BHS,25.264,-76.966,Atlantic and Central America,76
+CatlinSeaview_ATL_BLZ,17.229,-87.895,Atlantic and Central America,150
+CatlinSeaview_ATL_BMU,32.363,-64.902,Atlantic and Central America,43
+CatlinSeaview_ATL_CUW,12.128,-68.908,Atlantic and Central America,24
+CatlinSeaview_ATL_GLP,16.032,-61.438,Atlantic and Central America,64
+CatlinSeaview_ATL_MAF,18.117,-63.003,Atlantic and Central America,3
+CatlinSeaview_ATL_MEX,20.032,-87.184,Atlantic and Central America,40
+CatlinSeaview_ATL_SXM,18.01,-63.085,Atlantic and Central America,3
+CatlinSeaview_ATL_TCA,21.697,-71.978,Atlantic and Central America,16
+CatlinSeaview_ATL_VCT,12.842,-61.261,Atlantic and Central America,102
+CatlinSeaview_IND_CHA,-5.665,71.934,Indian Ocean,231
+CatlinSeaview_IND_MDV,4.029,73.195,Indian Ocean,1120
+CatlinSeaview_PAC_AUS,-14.77,140.088,Tropical Australia,2030
+CatlinSeaview_PAC_IDN,-1.034,119.29,Tropical Pacific islands,442
+CatlinSeaview_PAC_PHL,8.871,119.886,Tropical Pacific islands,140
+CatlinSeaview_PAC_SLB,-7.94,157.657,Tropical Pacific islands,299
+CatlinSeaview_PAC_TLS,-8.583,125.989,Tropical Pacific islands,392
+CatlinSeaview_PAC_TWN,22.472,120.83,Tropical Pacific islands,267
+CatlinSeaview_PAC_USA,20.591,-156.547,Tropical Pacific islands,713
+EMR202001,-29.714,159.062,Temperate Australia,2658
+FK200308,-21.904,113.058,Tropical Australia,761
+Hawaii_Archipelago_2019,21.368,-157.697,Tropical Pacific islands,229
+Mariana_2017,17.261,145.63,Tropical Pacific islands,1624
+PS201012,-32.653,152.302,Temperate Australia,630
+PS201211,-32.645,152.306,Temperate Australia,4509
+PS201502,-32.671,152.273,Temperate Australia,247
+RLS_Adelaide_2015,-34.786,138.363,Temperate Australia,178
+RLS_Adelaide_2016,-34.817,138.369,Temperate Australia,194
+RLS_Adelaide_2017,-34.938,138.398,Temperate Australia,220
+RLS_Adelaide_2018,-34.948,138.406,Temperate Australia,211
+RLS_Adelaide_2019,-35.184,138.46,Temperate Australia,63
+RLS_Adelaide_2020,-34.906,138.389,Temperate Australia,250
+RLS_Ambon_2015,-3.738,128.126,Tropical Pacific islands,134
+RLS_Andalusia_2014,36.819,-2.537,Atlantic and Central America,129
+RLS_Andalusia_2015,36.728,-3.494,Atlantic and Central America,74
+RLS_Austral Islands_2012,-21.81,-154.73,Tropical Pacific islands,21
+RLS_Batemans Marine Park_2008,-35.815,150.23,Temperate Australia,204
+RLS_Batemans Marine Park_2009,-35.796,150.233,Temperate Australia,444
+RLS_Batemans Marine Park_2010,-35.831,150.22,Temperate Australia,623
+RLS_Batemans Marine Park_2011,-35.845,150.214,Temperate Australia,387
+RLS_Batemans Marine Park_2012,-35.753,150.256,Temperate Australia,243
+RLS_Batemans Marine Park_2013,-35.947,150.219,Temperate Australia,216
+RLS_Batemans Marine Park_2015,-36.078,150.195,Temperate Australia,49
+RLS_Batemans Marine Park_2018,-36.116,150.135,Temperate Australia,39
+RLS_Batemans Marine Park_2019,-35.965,150.192,Temperate Australia,270
+RLS_Beware Reef_2008,-37.818,148.79,Temperate Australia,128
+RLS_Beware Reef_2009,-37.813,148.79,Temperate Australia,154
+RLS_Beware Reef_2010,-37.812,148.784,Temperate Australia,104
+RLS_Beware Reef_2011,-37.816,148.77,Temperate Australia,70
+RLS_Beware Reef_2012,-37.82,148.78,Temperate Australia,20
+RLS_Beware Reef_2013,-37.82,148.78,Temperate Australia,43
+RLS_Beware Reef_2014,-37.82,148.783,Temperate Australia,140
+RLS_Beware Reef_2015,-37.813,148.794,Temperate Australia,151
+RLS_Beware Reef_2016,-37.817,148.794,Temperate Australia,210
+RLS_Beware Reef_2017,-37.82,148.782,Temperate Australia,116
+RLS_Beware Reef_2018,-37.82,148.78,Temperate Australia,40
+RLS_Bicheno_2011,-41.877,148.313,Temperate Australia,22
+RLS_British Columbia_2017,51.719,-128.117,Temperate NE Pacific,115
+RLS_Cambodia_2009,10.73,102.87,Tropical Pacific islands,21
+RLS_Cape Howe_2008,-37.56,149.91,Temperate Australia,20
+RLS_Cape Howe_2009,-37.555,149.858,Temperate Australia,40
+RLS_Cape Howe_2011,-37.533,149.938,Temperate Australia,761
+RLS_Cape Howe_2013,-37.57,149.77,Temperate Australia,20
+RLS_Cape Howe_2014,-37.56,149.91,Temperate Australia,20
+RLS_Cape Howe_2015,-37.56,149.915,Temperate Australia,80
+"RLS_Carrie Bow, Belize_2015",16.804,-88.081,Atlantic and Central America,164
+"RLS_Carrie Bow, Belize_2018",16.792,-88.088,Atlantic and Central America,34
+RLS_Coiba_2008,7.87,-81.779,Atlantic and Central America,6
+RLS_Coiba_2011,7.924,-82.106,Atlantic and Central America,165
+RLS_Cook Islands_2009,-18.93,-159.76,Tropical Pacific islands,19
+RLS_Cook Islands_2012,-18.039,-163.185,Tropical Pacific islands,97
+RLS_Coral Sea_2019,-19.246,152.34,Tropical Australia,59
+RLS_D'Entrecasteaux Channel_2008,-43.06,147.33,Temperate Australia,11
+RLS_Derwent Estuary_2009,-42.964,147.335,Temperate Australia,39
+RLS_Dili_2014,-8.56,125.5,Tropical Pacific islands,9
+RLS_Easter Island_2012,-27.141,-109.437,Tropical Pacific islands,60
+RLS_Eden_2008,-37.1,149.93,Temperate Australia,10
+RLS_Eden_2011,-37.11,149.92,Temperate Australia,20
+RLS_El Hierro_2015,27.671,-17.984,Atlantic and Central America,65
+RLS_Elizabeth and Middleton Reefs_2018,-29.604,159.059,Temperate Australia,128
+RLS_Florida Keys_2011,24.62,-82.94,Atlantic and Central America,4
+RLS_Galapagos_2012,-1.208,-90.34,Atlantic and Central America,54
+RLS_Galicia_2015,42.394,-8.807,Atlantic and Central America,196
+RLS_Gipuzkoa_2015,43.364,-2.311,Atlantic and Central America,210
+RLS_Great Barrier Reef_2018,-14.686,145.458,Tropical Australia,136
+RLS_Great Barrier Reef_2019,-19.817,149.059,Tropical Australia,59
+RLS_Gulf St Vincent_2008,-35.469,138.262,Temperate Australia,150
+RLS_Gulf St Vincent_2011,-35.439,138.291,Temperate Australia,68
+RLS_Gulf St Vincent_2012,-35.476,138.247,Temperate Australia,189
+RLS_Gulf St Vincent_2013,-35.465,138.265,Temperate Australia,166
+RLS_Gulf St Vincent_2014,-35.476,138.251,Temperate Australia,131
+RLS_Gulf St Vincent_2017,-35.436,138.283,Temperate Australia,239
+RLS_Gulf St Vincent_2018,-35.52,138.16,Temperate Australia,82
+RLS_Gulf St Vincent_2020,-35.42,138.32,Temperate Australia,84
+RLS_Gulf of California_2014,29.012,-113.454,Tropical Pacific islands,162
+RLS_Gulf of California_2018,22.931,-109.816,Tropical Pacific islands,59
+RLS_Jervis Bay Marine Park_2008,-35.112,150.761,Temperate Australia,91
+RLS_Jervis Bay Marine Park_2009,-35.104,150.775,Temperate Australia,137
+RLS_Jervis Bay Marine Park_2010,-35.105,150.77,Temperate Australia,504
+RLS_Jervis Bay Marine Park_2011,-35.107,150.768,Temperate Australia,321
+RLS_Jervis Bay Marine Park_2013,-35.107,150.767,Temperate Australia,435
+RLS_Jervis Bay Marine Park_2015,-35.121,150.749,Temperate Australia,200
+RLS_Jervis Bay Marine Park_2016,-35.11,150.77,Temperate Australia,65
+RLS_Jervis Bay Marine Park_2018,-35.06,150.77,Temperate Australia,24
+RLS_Jervis Bay Marine Park_2019,-35.102,150.775,Temperate Australia,139
+RLS_Kai Ketjil_2015,-5.614,132.648,Tropical Pacific islands,131
+RLS_Kepulauan Watubeia_2015,-4.59,131.689,Tropical Pacific islands,11
+RLS_La Gomera_2015,28.094,-17.204,Atlantic and Central America,114
+RLS_La Palma_2012,28.602,-17.817,Atlantic and Central America,90
+RLS_Lanzarote_2012,28.92,-13.68,Atlantic and Central America,81
+RLS_Las Perlas_2011,8.468,-78.936,Atlantic and Central America,223
+RLS_Maria Island Reserve_2008,-42.59,148.05,Temperate Australia,31
+RLS_Melilla Coast_2015,35.209,-2.52,Atlantic and Central America,156
+RLS_New South Wales (Other)_2008,-35.5,150.4,Temperate Australia,10
+RLS_New South Wales (Other)_2009,-35.5,150.4,Temperate Australia,10
+RLS_New South Wales (Other)_2013,-35.5,150.399,Temperate Australia,32
+RLS_New South Wales (Other)_2014,-35.5,150.4,Temperate Australia,21
+RLS_Newfoundland and Labrador_2018,47.637,-52.737,Atlantic and Central America,58
+RLS_Nicaragua_2015,11.259,-85.914,Atlantic and Central America,174
+RLS_Ningaloo Marine Park_2012,-23.14,113.751,Tropical Australia,18
+RLS_Ningaloo Marine Park_2015,-23.128,113.765,Tropical Australia,746
+RLS_Ningaloo Marine Park_2016,-23.205,113.761,Tropical Australia,135
+RLS_Ningaloo Marine Park_2017,-23.226,113.765,Tropical Australia,113
+RLS_Ningaloo Marine Park_2019,-23.126,113.765,Tropical Australia,503
+RLS_North West Shelf_2018,-14.418,121.481,Tropical Australia,40
+RLS_Palau Kur_2015,-5.3,132.0,Tropical Pacific islands,37
+RLS_Port Phillip Bay_2008,-38.103,144.879,Temperate Australia,61
+RLS_Port Phillip Bay_2009,-38.261,144.68,Temperate Australia,653
+RLS_Port Phillip Bay_2010,-38.07,144.718,Temperate Australia,854
+RLS_Port Phillip Bay_2011,-38.145,144.791,Temperate Australia,182
+RLS_Port Phillip Bay_2012,-38.32,144.71,Temperate Australia,12
+RLS_Port Phillip Bay_2013,-38.108,144.775,Temperate Australia,595
+RLS_Port Phillip Bay_2014,-38.32,144.71,Temperate Australia,4
+RLS_Port Phillip Bay_2015,-38.253,144.669,Temperate Australia,143
+RLS_Port Phillip Bay_2016,-38.237,144.687,Temperate Australia,255
+RLS_Port Phillip Bay_2017,-38.322,144.719,Temperate Australia,161
+RLS_Port Phillip Bay_2018,-38.051,144.836,Temperate Australia,351
+RLS_Port Phillip Bay_2019,-38.169,144.801,Temperate Australia,380
+RLS_Port Phillip Bay_2020,-38.269,144.698,Temperate Australia,108
+RLS_Port Phillip Heads_2008,-38.285,144.686,Temperate Australia,89
+RLS_Port Phillip Heads_2009,-38.296,144.688,Temperate Australia,319
+RLS_Port Phillip Heads_2010,-38.303,144.682,Temperate Australia,210
+RLS_Port Phillip Heads_2011,-38.296,144.666,Temperate Australia,340
+RLS_Port Phillip Heads_2012,-38.292,144.661,Temperate Australia,654
+RLS_Port Phillip Heads_2013,-38.293,144.67,Temperate Australia,781
+RLS_Port Phillip Heads_2014,-38.28,144.7,Temperate Australia,20
+RLS_Port Phillip Heads_2015,-38.303,144.776,Temperate Australia,21
+RLS_Port Phillip Heads_2020,-38.293,144.679,Temperate Australia,681
+RLS_Port Stephens_2008,-32.731,152.141,Temperate Australia,149
+RLS_Port Stephens_2009,-32.715,152.154,Temperate Australia,460
+RLS_Port Stephens_2010,-32.719,152.151,Temperate Australia,283
+RLS_Port Stephens_2011,-32.714,152.169,Temperate Australia,209
+RLS_Port Stephens_2012,-32.738,152.142,Temperate Australia,14
+RLS_Port Stephens_2013,-32.714,152.159,Temperate Australia,212
+RLS_Port Stephens_2014,-32.711,152.167,Temperate Australia,30
+RLS_Port Stephens_2015,-32.719,152.183,Temperate Australia,85
+RLS_Port Stephens_2016,-32.714,152.154,Temperate Australia,221
+RLS_Port Stephens_2017,-32.734,152.157,Temperate Australia,261
+RLS_Port Stephens_2018,-32.721,152.158,Temperate Australia,172
+RLS_Port Stephens_2019,-32.731,152.159,Temperate Australia,278
+RLS_Port Stephens_2021,-32.713,152.146,Temperate Australia,49
+RLS_Pualu Kaimeer_2015,-5.163,132.01,Tropical Pacific islands,53
+RLS_Pulau Banda_2015,-4.626,130.05,Tropical Pacific islands,37
+RLS_Pulau Jamdena_2015,-7.475,131.245,Tropical Pacific islands,144
+RLS_Pulau Kasiui_2015,-4.533,131.698,Tropical Pacific islands,63
+RLS_Pulau Naira_2015,-4.518,129.891,Tropical Pacific islands,138
+RLS_Pulau Tioor_2015,-4.72,131.73,Tropical Pacific islands,23
+RLS_Pulau_2015,-4.58,130.042,Tropical Pacific islands,20
+RLS_Rocky Cape_2019,-40.879,145.543,Temperate Australia,36
+RLS_San Blas_2011,9.576,-78.915,Atlantic and Central America,68
+RLS_Seaflower Marine Reserve_2011,12.585,-81.69,Atlantic and Central America,70
+RLS_Solitary Islands_2008,-29.996,153.317,Temperate Australia,243
+RLS_Solitary Islands_2011,-30.186,153.214,Temperate Australia,68
+RLS_Solitary Islands_2016,-30.1,153.283,Temperate Australia,121
+RLS_Solitary Islands_2017,-30.197,153.225,Temperate Australia,59
+RLS_Solitary Islands_2018,-30.005,153.258,Temperate Australia,65
+RLS_Solitary Islands_2019,-30.029,153.297,Temperate Australia,247
+RLS_Southwestern Caribbean_2016,14.379,-80.267,Atlantic and Central America,125
+RLS_Swansea_2019,-41.232,148.313,Temperate Australia,93
+RLS_Sydney_2008,-33.845,151.283,Temperate Australia,55
+RLS_Sydney_2009,-33.873,151.264,Temperate Australia,411
+RLS_Sydney_2010,-33.827,151.287,Temperate Australia,203
+RLS_Sydney_2011,-33.832,151.285,Temperate Australia,373
+RLS_Sydney_2013,-33.842,151.283,Temperate Australia,143
+RLS_Sydney_2014,-33.835,151.277,Temperate Australia,501
+RLS_Sydney_2015,-33.851,151.272,Temperate Australia,344
+RLS_Sydney_2016,-33.852,151.273,Temperate Australia,322
+RLS_Sydney_2017,-33.879,151.263,Temperate Australia,590
+RLS_Sydney_2018,-33.907,151.248,Temperate Australia,185
+RLS_Sydney_2019,-33.86,151.27,Temperate Australia,488
+RLS_Sydney_2020,-33.845,151.278,Temperate Australia,485
+RLS_Tasman Peninsula_2019,-43.14,147.97,Temperate Australia,20
+RLS_Tasman Peninsula_2020,-42.849,147.929,Temperate Australia,29
+RLS_Tenerife_2011,28.359,-16.288,Atlantic and Central America,37
+RLS_Tenerife_2012,28.197,-16.424,Atlantic and Central America,108
+RLS_Tenerife_2013,28.097,-16.678,Atlantic and Central America,133
+RLS_Tonga_2012,-15.93,-173.78,Tropical Pacific islands,20
+RLS_Tuamotos_2012,-19.637,-140.444,Tropical Pacific islands,38
+RLS_Vancouver_2010,49.727,-124.159,Temperate NE Pacific,39
+RLS_Victor Harbor_2012,-35.45,138.3,Temperate Australia,88
+RLS_Victor Harbor_2013,-35.55,138.572,Temperate Australia,503
+RLS_Victor Harbor_2017,-35.535,138.513,Temperate Australia,200
+RLS_Victor Harbor_2018,-35.538,138.529,Temperate Australia,281
+RLS_Victor Harbor_2020,-35.578,138.616,Temperate Australia,173
+RLS_Victoria (other)_2008,-37.89,147.97,Temperate Australia,5
+RLS_Victoria (other)_2009,-38.027,146.981,Temperate Australia,39
+RLS_Victoria (other)_2014,-37.747,149.084,Temperate Australia,77
+RLS_Victoria (other)_2015,-37.879,148.0,Temperate Australia,53
+RLS_Victoria (other)_2017,-38.259,145.199,Temperate Australia,380
+RLS_Victoria (other)_2018,-38.303,144.859,Temperate Australia,277
+RLS_Wilsons Promontory_2020,-39.067,146.373,Temperate Australia,665
+SEQueensland201010,-27.132,153.48,Tropical Australia,8
+Samoa_2017,17.757,145.622,Tropical Pacific islands,127
+SolitaryIs201208,-30.289,153.23,Temperate Australia,718
+Sydney201211,-34.035,151.223,Temperate Australia,446
+Sydney201303,-34.072,151.183,Temperate Australia,312
+TasVic201602SS,-39.451,147.173,Temperate Australia,717
+Tasmania200810,-43.071,147.986,Temperate Australia,1428
+Tasmania200903,-42.36,148.156,Temperate Australia,233
+Tasmania200906,-43.09,147.671,Temperate Australia,1052
+Tasmania201006,-42.854,147.878,Temperate Australia,185
+Tasmania201106,-41.07,148.549,Temperate Australia,1422
+Tasmania201205,-42.147,148.486,Temperate Australia,107
+Tasmania201306,-40.539,148.623,Temperate Australia,1769
+Tasmania201406,-43.093,147.624,Temperate Australia,1526
+Tasmania201502,-43.335,147.109,Temperate Australia,185
+Tasmania201610,-41.948,148.457,Temperate Australia,624
+Tasmania201707,-40.448,148.476,Temperate Australia,1775
+Tasmania201808,-39.356,147.131,Temperate Australia,503
+Tasmania202001,-43.187,147.47,Temperate Australia,65
+Tasmania202208,-43.613,147.228,Temperate Australia,3
+WA201104,-30.6,114.834,Temperate Australia,2480
+WA201204,-28.828,114.011,Temperate Australia,796
+WA201304,-28.814,113.948,Temperate Australia,365
+Wake_2017,19.299,166.628,Tropical Pacific islands,2382
+fk180731,44.57,-125.149,Tropical Pacific islands,10
+ssk16-01,26.67,127.866,Tropical Pacific islands,139
+ssk17-01,26.67,127.866,Tropical Pacific islands,113
+ssk18-01,26.67,127.866,Tropical Pacific islands,4

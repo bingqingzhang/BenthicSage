@@ -1,0 +1,3726 @@
+[
+ {
+  "code": "80000000",
+  "name": "Biota",
+  "parent": null,
+  "chain": [
+   "CATAMI",
+   "Biota"
+  ],
+  "definition": "Organisms and the biological traces represented by the branches below."
+ },
+ {
+  "code": "35000000",
+  "name": "Ascidians",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians"
+  ],
+  "definition": "Sea squirts: sac-like tunicates, often with two siphons."
+ },
+ {
+  "code": "35000904",
+  "name": "Stalked",
+  "parent": "35000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Stalked"
+  ],
+  "definition": "Body carried above its attachment by a distinct stalk."
+ },
+ {
+  "code": "35000906",
+  "name": "Colonial",
+  "parent": "35000904",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Stalked",
+   "Colonial"
+  ],
+  "definition": "Multiple connected zooids forming one colony."
+ },
+ {
+  "code": "35000905",
+  "name": "Solitary",
+  "parent": "35000904",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Stalked",
+   "Solitary"
+  ],
+  "definition": "An individual rather than a connected colony."
+ },
+ {
+  "code": "35000901",
+  "name": "Unstalked",
+  "parent": "35000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Unstalked"
+  ],
+  "definition": "Body attached without a distinct supporting stalk."
+ },
+ {
+  "code": "35000903",
+  "name": "Colonial",
+  "parent": "35000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Unstalked",
+   "Colonial"
+  ],
+  "definition": "Multiple connected zooids forming one colony."
+ },
+ {
+  "code": "35000902",
+  "name": "Solitary",
+  "parent": "35000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Ascidians",
+   "Unstalked",
+   "Solitary"
+  ],
+  "definition": "An individual rather than a connected colony."
+ },
+ {
+  "code": "72000901",
+  "name": "Bacterial mats",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bacterial mats"
+  ],
+  "definition": "Visible microbial films or mats on the seabed."
+ },
+ {
+  "code": "70000901",
+  "name": "Cyanobacteria",
+  "parent": "72000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bacterial mats",
+   "Cyanobacteria"
+  ],
+  "definition": "Mat-forming photosynthetic cyanobacteria."
+ },
+ {
+  "code": "72000902",
+  "name": "Other",
+  "parent": "72000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bacterial mats",
+   "Other"
+  ],
+  "definition": "Other bacterial mats, not identified as cyanobacteria."
+ },
+ {
+  "code": "81000000",
+  "name": "Bioturbation",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation"
+  ],
+  "definition": "Observable traces or structures associated with biological activity."
+ },
+ {
+  "code": "81005000",
+  "name": "Crawling traces",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces"
+  ],
+  "definition": "Tracks left by movement over sediment."
+ },
+ {
+  "code": "81005003",
+  "name": "Complex trail",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Complex trail"
+  ],
+  "definition": "A track with a complex pattern."
+ },
+ {
+  "code": "81005006",
+  "name": "Crater row",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Crater row"
+  ],
+  "definition": "A sequence of crater-like depressions."
+ },
+ {
+  "code": "81005007",
+  "name": "Disturbed trace",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Disturbed trace"
+  ],
+  "definition": "A track expressed as disturbed sediment."
+ },
+ {
+  "code": "81005004",
+  "name": "Mounded trail",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Mounded trail"
+  ],
+  "definition": "A track expressed as raised sediment."
+ },
+ {
+  "code": "81005005",
+  "name": "Perforated trail",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Perforated trail"
+  ],
+  "definition": "A track marked by repeated holes."
+ },
+ {
+  "code": "81005002",
+  "name": "Thick trail",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Thick trail"
+  ],
+  "definition": "A relatively broad crawling track."
+ },
+ {
+  "code": "81005001",
+  "name": "Thin trail",
+  "parent": "81005000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Crawling traces",
+   "Thin trail"
+  ],
+  "definition": "A relatively narrow crawling track."
+ },
+ {
+  "code": "81001000",
+  "name": "Dwelling traces",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces"
+  ],
+  "definition": "Sediment features associated with occupancy or burrowing."
+ },
+ {
+  "code": "81001004",
+  "name": "Burrow cluster",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Burrow cluster"
+  ],
+  "definition": "Several closely grouped burrow openings."
+ },
+ {
+  "code": "81001012",
+  "name": "Crater cone",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Crater cone"
+  ],
+  "definition": "A conical feature with a crater-like opening."
+ },
+ {
+  "code": "81001001",
+  "name": "Elongate depression",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Elongate depression"
+  ],
+  "definition": "A lengthened hollow in the sediment."
+ },
+ {
+  "code": "81001013",
+  "name": "Fractured mound",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Fractured mound"
+  ],
+  "definition": "A raised feature with cracks or divisions."
+ },
+ {
+  "code": "81001002",
+  "name": "Large mound",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Large mound"
+  ],
+  "definition": "A relatively large raised sediment feature."
+ },
+ {
+  "code": "81001005",
+  "name": "Oblique burrow",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Oblique burrow"
+  ],
+  "definition": "An opening or shaft oriented obliquely."
+ },
+ {
+  "code": "81001007",
+  "name": "Paired burrow",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Paired burrow"
+  ],
+  "definition": "Two associated burrow openings."
+ },
+ {
+  "code": "81001010",
+  "name": "Rounded crater ring",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Rounded crater ring"
+  ],
+  "definition": "A crater bordered by a rounded rim."
+ },
+ {
+  "code": "81001006",
+  "name": "Single burrow",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Single burrow"
+  ],
+  "definition": "One discrete burrow opening."
+ },
+ {
+  "code": "81001003",
+  "name": "Small mound",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Small mound"
+  ],
+  "definition": "A relatively small raised sediment feature."
+ },
+ {
+  "code": "81001011",
+  "name": "Spiked crater ring",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Spiked crater ring"
+  ],
+  "definition": "A crater rim with pointed projections."
+ },
+ {
+  "code": "81001014",
+  "name": "Spotted mound",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Spotted mound"
+  ],
+  "definition": "A mound with a spotted surface pattern."
+ },
+ {
+  "code": "81001009",
+  "name": "Trapdoor burrow",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Trapdoor burrow"
+  ],
+  "definition": "A burrow with a lid-like cover."
+ },
+ {
+  "code": "81001008",
+  "name": "Vertical burrow",
+  "parent": "81001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Dwelling traces",
+   "Vertical burrow"
+  ],
+  "definition": "A burrow oriented down into the sediment."
+ },
+ {
+  "code": "81004000",
+  "name": "Feeding traces",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces"
+  ],
+  "definition": "Sediment patterns associated with feeding activity."
+ },
+ {
+  "code": "81004001",
+  "name": "Large rosette",
+  "parent": "81004000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces",
+   "Large rosette"
+  ],
+  "definition": "A relatively large rosette-shaped feeding pattern."
+ },
+ {
+  "code": "81004003",
+  "name": "Petal rosette",
+  "parent": "81004000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces",
+   "Petal rosette"
+  ],
+  "definition": "A rosette with petal-like components."
+ },
+ {
+  "code": "81004005",
+  "name": "Pincushion rosette",
+  "parent": "81004000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces",
+   "Pincushion rosette"
+  ],
+  "definition": "A rosette with a pincushion-like appearance."
+ },
+ {
+  "code": "81004004",
+  "name": "Rayed mound",
+  "parent": "81004000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces",
+   "Rayed mound"
+  ],
+  "definition": "A mound with radiating traces."
+ },
+ {
+  "code": "81004002",
+  "name": "Small rosette",
+  "parent": "81004000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Feeding traces",
+   "Small rosette"
+  ],
+  "definition": "A relatively small rosette-shaped feeding pattern."
+ },
+ {
+  "code": "81006000",
+  "name": "Organism tests",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Organism tests"
+  ],
+  "definition": "Visible test structures, including xenophyophore forms below."
+ },
+ {
+  "code": "81006002",
+  "name": "Globule xenophyophore",
+  "parent": "81006000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Organism tests",
+   "Globule xenophyophore"
+  ],
+  "definition": "A rounded, globule-like xenophyophore test."
+ },
+ {
+  "code": "81006001",
+  "name": "Lumpy xenophyophore",
+  "parent": "81006000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Organism tests",
+   "Lumpy xenophyophore"
+  ],
+  "definition": "An irregularly lumpy xenophyophore test."
+ },
+ {
+  "code": "81003000",
+  "name": "Resting traces",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Resting traces"
+  ],
+  "definition": "Impressions associated with an organism resting on sediment."
+ },
+ {
+  "code": "81003003",
+  "name": "Large depression",
+  "parent": "81003000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Resting traces",
+   "Large depression"
+  ],
+  "definition": "A relatively large resting hollow."
+ },
+ {
+  "code": "81003002",
+  "name": "Star impression",
+  "parent": "81003000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Resting traces",
+   "Star impression"
+  ],
+  "definition": "A star-shaped resting imprint."
+ },
+ {
+  "code": "81003001",
+  "name": "Urchin trace",
+  "parent": "81003000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Resting traces",
+   "Urchin trace"
+  ],
+  "definition": "A resting trace associated with an urchin."
+ },
+ {
+  "code": "81007000",
+  "name": "Unknown origin",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin"
+  ],
+  "definition": "A trace with an unresolved producer; children describe its shape."
+ },
+ {
+  "code": "81007006",
+  "name": "Fern",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Fern"
+  ],
+  "definition": "A fern-like trace pattern, not identification of a plant."
+ },
+ {
+  "code": "81007005",
+  "name": "Matchstick",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Matchstick"
+  ],
+  "definition": "A matchstick-like trace form."
+ },
+ {
+  "code": "81007003",
+  "name": "Mesh",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Mesh"
+  ],
+  "definition": "A mesh-like trace pattern."
+ },
+ {
+  "code": "81007001",
+  "name": "Ovoid pinnate",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Ovoid pinnate"
+  ],
+  "definition": "An oval trace pattern with feather-like divisions."
+ },
+ {
+  "code": "81007007",
+  "name": "Pogostick",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Pogostick"
+  ],
+  "definition": "A pogo-stick-like trace form."
+ },
+ {
+  "code": "81007002",
+  "name": "Round pinnate",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Round pinnate"
+  ],
+  "definition": "A rounded trace pattern with feather-like divisions."
+ },
+ {
+  "code": "81007004",
+  "name": "Spider",
+  "parent": "81007000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Unknown origin",
+   "Spider"
+  ],
+  "definition": "A spider-like trace pattern, not identification of an arthropod."
+ },
+ {
+  "code": "81002000",
+  "name": "Waste casts",
+  "parent": "81000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts"
+  ],
+  "definition": "Deposited material in cast-like structures."
+ },
+ {
+  "code": "81002001",
+  "name": "Coiled casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Coiled casts"
+  ],
+  "definition": "Casts arranged in coils."
+ },
+ {
+  "code": "81002005",
+  "name": "Curly casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Curly casts"
+  ],
+  "definition": "Casts forming curls."
+ },
+ {
+  "code": "81002004",
+  "name": "Mounded casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Mounded casts"
+  ],
+  "definition": "Casts accumulated into a mound."
+ },
+ {
+  "code": "81002006",
+  "name": "Nest casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Nest casts"
+  ],
+  "definition": "Casts forming a nest-like arrangement."
+ },
+ {
+  "code": "81002003",
+  "name": "Round casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Round casts"
+  ],
+  "definition": "Rounded cast structures."
+ },
+ {
+  "code": "81002007",
+  "name": "Spirals",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Spirals"
+  ],
+  "definition": "Spirally arranged casts."
+ },
+ {
+  "code": "81002008",
+  "name": "Switchbacks",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Switchbacks"
+  ],
+  "definition": "Casts with repeated reversals of direction."
+ },
+ {
+  "code": "81002002",
+  "name": "Wavy casts",
+  "parent": "81002000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bioturbation",
+   "Waste casts",
+   "Wavy casts"
+  ],
+  "definition": "Casts following an undulating path."
+ },
+ {
+  "code": "19100000",
+  "name": "Brachiopods",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Brachiopods"
+  ],
+  "definition": "Marine animals with dorsal and ventral shell valves."
+ },
+ {
+  "code": "20000000",
+  "name": "Bryozoa",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa"
+  ],
+  "definition": "Colonies of small zooids, appearing as crusts or erect structures."
+ },
+ {
+  "code": "20000901",
+  "name": "Hard",
+  "parent": "20000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Hard"
+  ],
+  "definition": "Rigid, calcified bryozoan colonies."
+ },
+ {
+  "code": "20000908",
+  "name": "Branching",
+  "parent": "20000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Hard",
+   "Branching"
+  ],
+  "definition": "An erect form divided into multiple branches."
+ },
+ {
+  "code": "20000902",
+  "name": "Encrusting",
+  "parent": "20000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Hard",
+   "Encrusting"
+  ],
+  "definition": "A layer growing closely along the supporting surface."
+ },
+ {
+  "code": "20000903",
+  "name": "Fenestrate",
+  "parent": "20000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Hard",
+   "Fenestrate"
+  ],
+  "definition": "A colony with window-like openings or a lattice."
+ },
+ {
+  "code": "20000904",
+  "name": "Massive",
+  "parent": "20000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Hard",
+   "Massive"
+  ],
+  "definition": "A bulky, solid-looking growth form."
+ },
+ {
+  "code": "20000905",
+  "name": "Soft",
+  "parent": "20000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Soft"
+  ],
+  "definition": "Flexible bryozoan colonies."
+ },
+ {
+  "code": "20000906",
+  "name": "Dendroid",
+  "parent": "20000905",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Soft",
+   "Dendroid"
+  ],
+  "definition": "A tree-like branching colony."
+ },
+ {
+  "code": "20000907",
+  "name": "Foliaceous",
+  "parent": "20000905",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Bryozoa",
+   "Soft",
+   "Foliaceous"
+  ],
+  "definition": "A leafy colony with flattened parts."
+ },
+ {
+  "code": "11500000",
+  "name": "Cnidaria",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria"
+  ],
+  "definition": "The cnidarian groups listed below, including corals and anemones."
+ },
+ {
+  "code": "11500901",
+  "name": "Colonial anemones",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Colonial anemones"
+  ],
+  "definition": "The grouped anemone-like forms in the two child categories."
+ },
+ {
+  "code": "11280000",
+  "name": "Corallimorphs",
+  "parent": "11500901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Colonial anemones",
+   "Corallimorphs"
+  ],
+  "definition": "Corallimorpharian polyps with an expanded oral disc and no stony skeleton."
+ },
+ {
+  "code": "11284000",
+  "name": "Zoanthids",
+  "parent": "11500901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Colonial anemones",
+   "Zoanthids"
+  ],
+  "definition": "Zoantharian polyps, often grouped or linked by tissue."
+ },
+ {
+  "code": "11168000",
+  "name": "Corals",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals"
+  ],
+  "definition": "The stony, black and octocoral branches below."
+ },
+ {
+  "code": "11168901",
+  "name": "Black & Octocorals",
+  "parent": "11168000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals"
+  ],
+  "definition": "Black corals and octocorals grouped for this image classification."
+ },
+ {
+  "code": "11171000",
+  "name": "Blue coral (Heliopora)",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Blue coral (Heliopora)"
+  ],
+  "definition": "Heliopora, an octocoral with a calcified blue skeleton."
+ },
+ {
+  "code": "11168902",
+  "name": "Branching (3D)",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)"
+  ],
+  "definition": "Branches extending through several planes."
+ },
+ {
+  "code": "11168909",
+  "name": "Fleshy",
+  "parent": "11168902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Fleshy"
+  ],
+  "definition": "Thick, visibly soft-tissue-dominated growth."
+ },
+ {
+  "code": "11168911",
+  "name": "Arborescent",
+  "parent": "11168909",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Fleshy",
+   "Arborescent"
+  ],
+  "definition": "A tree-like arrangement of branches."
+ },
+ {
+  "code": "11168910",
+  "name": "Mushroom",
+  "parent": "11168909",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Fleshy",
+   "Mushroom"
+  ],
+  "definition": "A cap-like soft-coral form on a narrower base."
+ },
+ {
+  "code": "11168903",
+  "name": "Non-fleshy",
+  "parent": "11168902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy"
+  ],
+  "definition": "Slender or skeletal-looking branches without a bulky fleshy form."
+ },
+ {
+  "code": "11168904",
+  "name": "Arborescent",
+  "parent": "11168903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy",
+   "Arborescent"
+  ],
+  "definition": "A tree-like arrangement of branches."
+ },
+ {
+  "code": "11168905",
+  "name": "Bottle-brush",
+  "parent": "11168903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy",
+   "Bottle-brush"
+  ],
+  "definition": "Branchlets distributed around a main axis like a bottle brush."
+ },
+ {
+  "code": "11168907",
+  "name": "Complex",
+  "parent": "11168905",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy",
+   "Bottle-brush",
+   "Complex"
+  ],
+  "definition": "A bottle-brush colony with higher-order branching."
+ },
+ {
+  "code": "11168906",
+  "name": "Simple",
+  "parent": "11168905",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy",
+   "Bottle-brush",
+   "Simple"
+  ],
+  "definition": "One bottle-brush axis without repeated higher-order branching."
+ },
+ {
+  "code": "11168908",
+  "name": "Bushy",
+  "parent": "11168903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Branching (3D)",
+   "Non-fleshy",
+   "Bushy"
+  ],
+  "definition": "A densely branched, bush-like colony."
+ },
+ {
+  "code": "11168919",
+  "name": "Encrusting",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Encrusting"
+  ],
+  "definition": "A layer growing closely along the supporting surface."
+ },
+ {
+  "code": "11168912",
+  "name": "Fan (2D)",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Fan (2D)"
+  ],
+  "definition": "Branches mainly arranged in one plane."
+ },
+ {
+  "code": "11168913",
+  "name": "Fern-frond",
+  "parent": "11168912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Fan (2D)",
+   "Fern-frond"
+  ],
+  "definition": "A flattened, pinnate arrangement resembling a fern frond."
+ },
+ {
+  "code": "11168915",
+  "name": "Complex",
+  "parent": "11168913",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Fan (2D)",
+   "Fern-frond",
+   "Complex"
+  ],
+  "definition": "A fern-frond form with more elaborate repeated branching."
+ },
+ {
+  "code": "11168914",
+  "name": "Simple",
+  "parent": "11168913",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Fan (2D)",
+   "Fern-frond",
+   "Simple"
+  ],
+  "definition": "A fern-frond form with comparatively simple pinnate branching."
+ },
+ {
+  "code": "11168916",
+  "name": "Rigid",
+  "parent": "11168912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Fan (2D)",
+   "Rigid"
+  ],
+  "definition": "A stiff fan-shaped colony."
+ },
+ {
+  "code": "11168920",
+  "name": "Massive soft corals",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Massive soft corals"
+  ],
+  "definition": "Bulky octocoral colonies without a dominant branched or fan form."
+ },
+ {
+  "code": "11201901",
+  "name": "Organ pipe coral (Tubipora)",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Organ pipe coral (Tubipora)"
+  ],
+  "definition": "Tubipora with parallel skeletal tubes linked by platforms."
+ },
+ {
+  "code": "11168918",
+  "name": "Quill (seapen)",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Quill (seapen)"
+  ],
+  "definition": "A sea-pen form with a main axis anchored in sediment."
+ },
+ {
+  "code": "11168917",
+  "name": "Whip",
+  "parent": "11168901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Black & Octocorals",
+   "Whip"
+  ],
+  "definition": "A long slender whip-like coral axis."
+ },
+ {
+  "code": "11290000",
+  "name": "Stony corals",
+  "parent": "11168000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals"
+  ],
+  "definition": "Scleractinian corals with a stony skeleton."
+ },
+ {
+  "code": "11290904",
+  "name": "Bottlebrush",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Bottlebrush"
+  ],
+  "definition": "Stony-coral branches with bottlebrush-like branchlets."
+ },
+ {
+  "code": "11290912",
+  "name": "Branching",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Branching"
+  ],
+  "definition": "An erect form divided into multiple branches."
+ },
+ {
+  "code": "11290915",
+  "name": "Columnar",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Columnar"
+  ],
+  "definition": "Upright column-like coral growth."
+ },
+ {
+  "code": "11290910",
+  "name": "Corymbose",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Corymbose"
+  ],
+  "definition": "A dense, irregularly bushy branching coral form."
+ },
+ {
+  "code": "11290909",
+  "name": "Digitate",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Digitate"
+  ],
+  "definition": "Finger-like coral projections with limited further branching."
+ },
+ {
+  "code": "11290908",
+  "name": "Encrusting",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Encrusting"
+  ],
+  "definition": "A layer growing closely along the supporting surface."
+ },
+ {
+  "code": "11290907",
+  "name": "Foliose / plate",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Foliose / plate"
+  ],
+  "definition": "Flattened leaf-like or plate-like coral growth."
+ },
+ {
+  "code": "11290906",
+  "name": "Massive",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Massive"
+  ],
+  "definition": "A bulky, solid-looking growth form."
+ },
+ {
+  "code": "11290901",
+  "name": "Solitary",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Solitary"
+  ],
+  "definition": "An individual rather than a connected colony."
+ },
+ {
+  "code": "11290903",
+  "name": "Attached",
+  "parent": "11290901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Solitary",
+   "Attached"
+  ],
+  "definition": "A solitary coral fixed to the substratum."
+ },
+ {
+  "code": "11290902",
+  "name": "Free-living",
+  "parent": "11290901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Solitary",
+   "Free-living"
+  ],
+  "definition": "A solitary coral not fixed to the substratum."
+ },
+ {
+  "code": "11298000",
+  "name": "Mushroom (Fungiidae)",
+  "parent": "11290901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Solitary",
+   "Mushroom (Fungiidae)"
+  ],
+  "definition": "A mushroom coral of the Fungiidae form."
+ },
+ {
+  "code": "11290913",
+  "name": "Staghorn",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Staghorn"
+  ],
+  "definition": "Open antler-like branching coral growth."
+ },
+ {
+  "code": "11290905",
+  "name": "Sub-massive",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Sub-massive"
+  ],
+  "definition": "A thick-bodied coral form with short protrusions."
+ },
+ {
+  "code": "11290911",
+  "name": "Tabulate",
+  "parent": "11290000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Corals",
+   "Stony corals",
+   "Tabulate"
+  ],
+  "definition": "A broad table-like coral colony."
+ },
+ {
+  "code": "11077000",
+  "name": "Hydrocorals",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Hydrocorals"
+  ],
+  "definition": "Hydrozoan corals with a hard skeleton."
+ },
+ {
+  "code": "11077906",
+  "name": "Branching",
+  "parent": "11077000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Hydrocorals",
+   "Branching"
+  ],
+  "definition": "An erect form divided into multiple branches."
+ },
+ {
+  "code": "11077907",
+  "name": "Submassive / encrusting",
+  "parent": "11077000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Hydrocorals",
+   "Submassive / encrusting"
+  ],
+  "definition": "Thick low growth or a surface-covering hydrocoral form."
+ },
+ {
+  "code": "11001000",
+  "name": "Hydroids",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Hydroids"
+  ],
+  "definition": "Hydrozoan polyps, often forming fine branching colonies."
+ },
+ {
+  "code": "11229000",
+  "name": "True anemones",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "True anemones"
+  ],
+  "definition": "Actiniarian polyps with tentacles around an oral disc."
+ },
+ {
+  "code": "11229901",
+  "name": "Flytrap",
+  "parent": "11229000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "True anemones",
+   "Flytrap"
+  ],
+  "definition": "An anemone with a flytrap-like oral form."
+ },
+ {
+  "code": "11229902",
+  "name": "Fourlobed",
+  "parent": "11229000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "True anemones",
+   "Fourlobed"
+  ],
+  "definition": "An anemone with a conspicuously four-lobed form."
+ },
+ {
+  "code": "11229903",
+  "name": "Other anemones",
+  "parent": "11229000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "True anemones",
+   "Other anemones"
+  ],
+  "definition": "Other true anemones outside the two named forms."
+ },
+ {
+  "code": "11164000",
+  "name": "Tube anemones",
+  "parent": "11500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Cnidaria",
+   "Tube anemones"
+  ],
+  "definition": "Anemone-like animals extending from a tube in sediment."
+ },
+ {
+  "code": "27000000",
+  "name": "Crustacea",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea"
+  ],
+  "definition": "Crustaceans with articulated appendages and an external skeleton."
+ },
+ {
+  "code": "27500000",
+  "name": "Barnacles",
+  "parent": "27000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Barnacles"
+  ],
+  "definition": "Sessile crustaceans enclosed by plates."
+ },
+ {
+  "code": "27500902",
+  "name": "Acorn",
+  "parent": "27500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Barnacles",
+   "Acorn"
+  ],
+  "definition": "A sessile, conical barnacle without a long stalk."
+ },
+ {
+  "code": "27500901",
+  "name": "Stalked",
+  "parent": "27500000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Barnacles",
+   "Stalked"
+  ],
+  "definition": "A barnacle with a fleshy stalk below its plated body."
+ },
+ {
+  "code": "28000903",
+  "name": "Crabs",
+  "parent": "27000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Crabs"
+  ],
+  "definition": "Crab-like crustaceans in the child groups below."
+ },
+ {
+  "code": "28836000",
+  "name": "King crabs",
+  "parent": "28000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Crabs",
+   "King crabs"
+  ],
+  "definition": "King-crab forms, often with long legs and a robust carapace."
+ },
+ {
+  "code": "28843000",
+  "name": "Porcelain crabs",
+  "parent": "28000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Crabs",
+   "Porcelain crabs"
+  ],
+  "definition": "Flattened crab-like anomurans with conspicuous claws."
+ },
+ {
+  "code": "28850000",
+  "name": "True crabs",
+  "parent": "28000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Crabs",
+   "True crabs"
+  ],
+  "definition": "Brachyuran crabs with a broad carapace and reduced abdomen."
+ },
+ {
+  "code": "28825901",
+  "name": "Hermit crabs",
+  "parent": "27000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Hermit crabs"
+  ],
+  "definition": "Crabs sheltering a soft abdomen in a carried home or associated cover."
+ },
+ {
+  "code": "28825903",
+  "name": "With anemones",
+  "parent": "28825901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Hermit crabs",
+   "With anemones"
+  ],
+  "definition": "A hermit crab associated with anemone cover."
+ },
+ {
+  "code": "28825902",
+  "name": "With shell or stone home",
+  "parent": "28825901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Hermit crabs",
+   "With shell or stone home"
+  ],
+  "definition": "A hermit crab using a shell or stone home."
+ },
+ {
+  "code": "28000902",
+  "name": "Lobsters",
+  "parent": "27000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Lobsters"
+  ],
+  "definition": "Lobster-like crustaceans in the child groups below."
+ },
+ {
+  "code": "28820000",
+  "name": "Rock lobsters",
+  "parent": "28000902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Lobsters",
+   "Rock lobsters"
+  ],
+  "definition": "Spiny lobsters with long antennae and no large front claws."
+ },
+ {
+  "code": "28821000",
+  "name": "Slipper lobsters / bugs",
+  "parent": "28000902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Lobsters",
+   "Slipper lobsters / bugs"
+  ],
+  "definition": "Flattened lobsters with broad plate-like antennae."
+ },
+ {
+  "code": "28825904",
+  "name": "Squat lobsters",
+  "parent": "28000902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Lobsters",
+   "Squat lobsters"
+  ],
+  "definition": "Flattened lobster-like animals with a folded abdomen and long claws."
+ },
+ {
+  "code": "28786000",
+  "name": "True lobsters",
+  "parent": "28000902",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Lobsters",
+   "True lobsters"
+  ],
+  "definition": "Lobsters with prominent front claws."
+ },
+ {
+  "code": "28000901",
+  "name": "Prawns / shrimps / mysids",
+  "parent": "27000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Crustacea",
+   "Prawns / shrimps / mysids"
+  ],
+  "definition": "Small elongated shrimp-like crustaceans."
+ },
+ {
+  "code": "25000000",
+  "name": "Echinoderms",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms"
+  ],
+  "definition": "The sea-star, urchin, cucumber and crinoid groups below."
+ },
+ {
+  "code": "25001000",
+  "name": "Feather stars",
+  "parent": "25000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Feather stars"
+  ],
+  "definition": "Crinoids bearing multiple feathery arms."
+ },
+ {
+  "code": "25001901",
+  "name": "Stalked crinoids",
+  "parent": "25001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Feather stars",
+   "Stalked crinoids"
+  ],
+  "definition": "Crinoids supported by an attachment stalk."
+ },
+ {
+  "code": "25001902",
+  "name": "Unstalked crinoids",
+  "parent": "25001000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Feather stars",
+   "Unstalked crinoids"
+  ],
+  "definition": "Crinoids without a supporting stalk."
+ },
+ {
+  "code": "25160000",
+  "name": "Ophiuroids",
+  "parent": "25000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Ophiuroids"
+  ],
+  "definition": "Brittle-star and basket-star forms with arms distinct from the disc."
+ },
+ {
+  "code": "25160902",
+  "name": "Basket stars",
+  "parent": "25160000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Ophiuroids",
+   "Basket stars"
+  ],
+  "definition": "Ophiuroids with repeatedly branched arms."
+ },
+ {
+  "code": "25160901",
+  "name": "Brittle / snake stars",
+  "parent": "25160000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Ophiuroids",
+   "Brittle / snake stars"
+  ],
+  "definition": "Ophiuroids with slender unbranched arms."
+ },
+ {
+  "code": "25400000",
+  "name": "Sea cucumbers",
+  "parent": "25000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea cucumbers"
+  ],
+  "definition": "Elongated, soft-bodied holothurians."
+ },
+ {
+  "code": "25400901",
+  "name": "Benthic",
+  "parent": "25400000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea cucumbers",
+   "Benthic"
+  ],
+  "definition": "A sea cucumber associated with the seabed."
+ },
+ {
+  "code": "25400902",
+  "name": "Pelagic / swimming",
+  "parent": "25400000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea cucumbers",
+   "Pelagic / swimming"
+  ],
+  "definition": "A sea cucumber showing a swimming or pelagic form."
+ },
+ {
+  "code": "25102000",
+  "name": "Sea stars",
+  "parent": "25000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea stars"
+  ],
+  "definition": "Asteroids with broad arms continuous with the central body."
+ },
+ {
+  "code": "25200000",
+  "name": "Sea urchins",
+  "parent": "25000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea urchins"
+  ],
+  "definition": "Echinoids with a rigid test, usually bearing spines."
+ },
+ {
+  "code": "25200902",
+  "name": "Irregular urchins",
+  "parent": "25200000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea urchins",
+   "Irregular urchins"
+  ],
+  "definition": "Flattened or bilaterally organized echinoids."
+ },
+ {
+  "code": "25200901",
+  "name": "Regular urchins",
+  "parent": "25200000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Echinoderms",
+   "Sea urchins",
+   "Regular urchins"
+  ],
+  "definition": "Approximately radially symmetric, often globular echinoids."
+ },
+ {
+  "code": "37000000",
+  "name": "Fishes",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes"
+  ],
+  "definition": "Fish forms in the branches below."
+ },
+ {
+  "code": "37990083",
+  "name": "Bony fishes",
+  "parent": "37000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Bony fishes"
+  ],
+  "definition": "Typical bony fish forms; eels are a separate CATAMI branch."
+ },
+ {
+  "code": "37990025",
+  "name": "Eels",
+  "parent": "37000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Eels"
+  ],
+  "definition": "Elongated eel-shaped fishes."
+ },
+ {
+  "code": "37990082",
+  "name": "Elasmobranchs",
+  "parent": "37000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Elasmobranchs"
+  ],
+  "definition": "CATAMI's grouping of sharks, rays, skates and chimaeras."
+ },
+ {
+  "code": "37990028",
+  "name": "Chimaeras",
+  "parent": "37990082",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Elasmobranchs",
+   "Chimaeras"
+  ],
+  "definition": "Chimaera or ratfish forms; retained under the CATAMI parent shown."
+ },
+ {
+  "code": "37990030",
+  "name": "Rays & skates",
+  "parent": "37990082",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Elasmobranchs",
+   "Rays & skates"
+  ],
+  "definition": "Dorsoventrally flattened cartilaginous fishes with expanded pectoral fins."
+ },
+ {
+  "code": "37990016",
+  "name": "Sharks",
+  "parent": "37990082",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Fishes",
+   "Elasmobranchs",
+   "Sharks"
+  ],
+  "definition": "Shark-shaped cartilaginous fishes."
+ },
+ {
+  "code": "80600903",
+  "name": "Jellies",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies"
+  ],
+  "definition": "Gelatinous animals spanning the groups below."
+ },
+ {
+  "code": "12000000",
+  "name": "Ctenophores",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Ctenophores"
+  ],
+  "definition": "Comb jellies, including identifiable benthic forms."
+ },
+ {
+  "code": "11150000",
+  "name": "Cubozoa",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Cubozoa"
+  ],
+  "definition": "Box-shaped jellyfish."
+ },
+ {
+  "code": "11000901",
+  "name": "Hydromedusae",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Hydromedusae"
+  ],
+  "definition": "Hydrozoan medusae."
+ },
+ {
+  "code": "35101000",
+  "name": "Pyrosomes",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Pyrosomes"
+  ],
+  "definition": "Colonial tunicates forming a hollow tube."
+ },
+ {
+  "code": "35100000",
+  "name": "Salps",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Salps"
+  ],
+  "definition": "Barrel-shaped gelatinous tunicates, solitary or in chains."
+ },
+ {
+  "code": "11120000",
+  "name": "Scyphozoa",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Scyphozoa"
+  ],
+  "definition": "Scyphozoan jellyfish."
+ },
+ {
+  "code": "11090000",
+  "name": "Siphonophores",
+  "parent": "80600903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Jellies",
+   "Siphonophores"
+  ],
+  "definition": "Colonial gelatinous hydrozoans with specialized zooids."
+ },
+ {
+  "code": "80300000",
+  "name": "Macroalgae",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae"
+  ],
+  "definition": "Visible multicellular algae, classified by growth form and algal group."
+ },
+ {
+  "code": "80300911",
+  "name": "Articulated calcareous",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Articulated calcareous"
+  ],
+  "definition": "Calcified algal segments connected by joints."
+ },
+ {
+  "code": "80300912",
+  "name": "Green",
+  "parent": "80300911",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Articulated calcareous",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300913",
+  "name": "Red",
+  "parent": "80300911",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Articulated calcareous",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300926",
+  "name": "Encrusting",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting"
+  ],
+  "definition": "A layer growing closely along the supporting surface."
+ },
+ {
+  "code": "80300927",
+  "name": "Brown",
+  "parent": "80300926",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300928",
+  "name": "Green",
+  "parent": "80300926",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300929",
+  "name": "Red",
+  "parent": "80300926",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300934",
+  "name": "Calcareous",
+  "parent": "80300929",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting",
+   "Red",
+   "Calcareous"
+  ],
+  "definition": "A calcified red-algal crust."
+ },
+ {
+  "code": "80300935",
+  "name": "Non-calcareous",
+  "parent": "80300929",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Encrusting",
+   "Red",
+   "Non-calcareous"
+  ],
+  "definition": "A red-algal crust lacking calcification."
+ },
+ {
+  "code": "80300903",
+  "name": "Erect coarse branching",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect coarse branching"
+  ],
+  "definition": "Upright algae with conspicuously robust branches."
+ },
+ {
+  "code": "80300904",
+  "name": "Brown",
+  "parent": "80300903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect coarse branching",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300905",
+  "name": "Green",
+  "parent": "80300903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect coarse branching",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300906",
+  "name": "Red",
+  "parent": "80300903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect coarse branching",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300907",
+  "name": "Erect fine branching",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect fine branching"
+  ],
+  "definition": "Upright algae with fine branches."
+ },
+ {
+  "code": "80300908",
+  "name": "Brown",
+  "parent": "80300907",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect fine branching",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300909",
+  "name": "Green",
+  "parent": "80300907",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect fine branching",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300910",
+  "name": "Red",
+  "parent": "80300907",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Erect fine branching",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300930",
+  "name": "Filamentous / filiform",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Filamentous / filiform"
+  ],
+  "definition": "Thread-like algal growth."
+ },
+ {
+  "code": "80300931",
+  "name": "Brown",
+  "parent": "80300930",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Filamentous / filiform",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300932",
+  "name": "Green",
+  "parent": "80300930",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Filamentous / filiform",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300933",
+  "name": "Red",
+  "parent": "80300930",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Filamentous / filiform",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300914",
+  "name": "Globose / saccate",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Globose / saccate"
+  ],
+  "definition": "Rounded or sac-shaped algal growth."
+ },
+ {
+  "code": "80300915",
+  "name": "Brown",
+  "parent": "80300914",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Globose / saccate",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300916",
+  "name": "Green",
+  "parent": "80300914",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Globose / saccate",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300917",
+  "name": "Red",
+  "parent": "80300914",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Globose / saccate",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300918",
+  "name": "Laminate",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Laminate"
+  ],
+  "definition": "Low, lobed or plate-shaped algae."
+ },
+ {
+  "code": "80300919",
+  "name": "Brown",
+  "parent": "80300918",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Laminate",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300920",
+  "name": "Green",
+  "parent": "80300918",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Laminate",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300921",
+  "name": "Red",
+  "parent": "80300918",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Laminate",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300901",
+  "name": "Large canopy-forming",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Large canopy-forming"
+  ],
+  "definition": "Large algae forming an elevated canopy."
+ },
+ {
+  "code": "80300902",
+  "name": "Brown",
+  "parent": "80300901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Large canopy-forming",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300922",
+  "name": "Sheet-like / membraneous",
+  "parent": "80300000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Sheet-like / membraneous"
+  ],
+  "definition": "Thin, flexible sheet-like algae."
+ },
+ {
+  "code": "80300923",
+  "name": "Brown",
+  "parent": "80300922",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Sheet-like / membraneous",
+   "Brown"
+  ],
+  "definition": "Brown-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300924",
+  "name": "Green",
+  "parent": "80300922",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Sheet-like / membraneous",
+   "Green"
+  ],
+  "definition": "Green-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "80300925",
+  "name": "Red",
+  "parent": "80300922",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Macroalgae",
+   "Sheet-like / membraneous",
+   "Red"
+  ],
+  "definition": "Red-algal group within the parent growth form; colour alone can mislead."
+ },
+ {
+  "code": "23000000",
+  "name": "Molluscs",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs"
+  ],
+  "definition": "The shelled and soft-bodied molluscan groups below."
+ },
+ {
+  "code": "23199000",
+  "name": "Bivalves",
+  "parent": "23000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Bivalves"
+  ],
+  "definition": "Molluscs with two hinged shell valves."
+ },
+ {
+  "code": "23590000",
+  "name": "Cephalopods",
+  "parent": "23000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Cephalopods"
+  ],
+  "definition": "Molluscs with arms or tentacles around the head."
+ },
+ {
+  "code": "23607000",
+  "name": "Cuttlefish",
+  "parent": "23590000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Cephalopods",
+   "Cuttlefish"
+  ],
+  "definition": "Broad-bodied cephalopods with lateral fins."
+ },
+ {
+  "code": "23650000",
+  "name": "Octopods",
+  "parent": "23590000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Cephalopods",
+   "Octopods"
+  ],
+  "definition": "Eight-armed cephalopods without the usual squid-like body form."
+ },
+ {
+  "code": "23615000",
+  "name": "Squid",
+  "parent": "23590000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Cephalopods",
+   "Squid"
+  ],
+  "definition": "Elongated cephalopods with arms, feeding tentacles and fins."
+ },
+ {
+  "code": "23100000",
+  "name": "Chitons",
+  "parent": "23000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Chitons"
+  ],
+  "definition": "Molluscs with a series of eight dorsal shell plates."
+ },
+ {
+  "code": "24000000",
+  "name": "Gastropods",
+  "parent": "23000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Molluscs",
+   "Gastropods"
+  ],
+  "definition": "Snails and slugs, including shell-less forms."
+ },
+ {
+  "code": "33000000",
+  "name": "Sea spiders",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sea spiders"
+  ],
+  "definition": "Pycnogonids with a small body and long slender legs."
+ },
+ {
+  "code": "63600901",
+  "name": "Seagrasses",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Seagrasses"
+  ],
+  "definition": "Marine flowering plants with leaves arising from rooted shoots."
+ },
+ {
+  "code": "63600902",
+  "name": "Elliptical leaves",
+  "parent": "63600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Seagrasses",
+   "Elliptical leaves"
+  ],
+  "definition": "Seagrass with oval or elliptical leaf blades."
+ },
+ {
+  "code": "63600903",
+  "name": "Strap-like leaves",
+  "parent": "63600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Seagrasses",
+   "Strap-like leaves"
+  ],
+  "definition": "Seagrass with elongated ribbon-like leaf blades."
+ },
+ {
+  "code": "10000000",
+  "name": "Sponges",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges"
+  ],
+  "definition": "Poriferans, often with visible pores or excurrent openings."
+ },
+ {
+  "code": "10000901",
+  "name": "Crusts",
+  "parent": "10000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Crusts"
+  ],
+  "definition": "Sponges spreading within or close to a surface."
+ },
+ {
+  "code": "10000917",
+  "name": "Creeping / ramose",
+  "parent": "10000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Crusts",
+   "Creeping / ramose"
+  ],
+  "definition": "Surface-following sponge branches or runners."
+ },
+ {
+  "code": "10000902",
+  "name": "Encrusting",
+  "parent": "10000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Crusts",
+   "Encrusting"
+  ],
+  "definition": "A layer growing closely along the supporting surface."
+ },
+ {
+  "code": "10000921",
+  "name": "Endolithic / bioeroding",
+  "parent": "10000901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Crusts",
+   "Endolithic / bioeroding"
+  ],
+  "definition": "A sponge living within or excavating hard substrate."
+ },
+ {
+  "code": "10000909",
+  "name": "Cup-likes",
+  "parent": "10000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes"
+  ],
+  "definition": "Sponge forms organized around a cup, cavity or related radial shape."
+ },
+ {
+  "code": "10000907",
+  "name": "Barrels",
+  "parent": "10000909",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Barrels"
+  ],
+  "definition": "Thick-walled barrel-shaped sponges with a broad opening."
+ },
+ {
+  "code": "10000910",
+  "name": "Cups",
+  "parent": "10000909",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Cups"
+  ],
+  "definition": "Cup-like sponge forms and their flattened derivatives below."
+ },
+ {
+  "code": "10000919",
+  "name": "Cup / goblet",
+  "parent": "10000910",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Cups",
+   "Cup / goblet"
+  ],
+  "definition": "A sponge forming a complete cup or goblet."
+ },
+ {
+  "code": "10000918",
+  "name": "Incomplete cup / curled fan",
+  "parent": "10000910",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Cups",
+   "Incomplete cup / curled fan"
+  ],
+  "definition": "An incompletely closed cup or curled fan-shaped sponge."
+ },
+ {
+  "code": "10000920",
+  "name": "Tables / discs",
+  "parent": "10000910",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Cups",
+   "Tables / discs"
+  ],
+  "definition": "Flattened table-like or disc-like sponge forms."
+ },
+ {
+  "code": "10000911",
+  "name": "Tubes and chimneys",
+  "parent": "10000909",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Cup-likes",
+   "Tubes and chimneys"
+  ],
+  "definition": "Elongated hollow sponges with a terminal opening."
+ },
+ {
+  "code": "10000912",
+  "name": "Erect forms",
+  "parent": "10000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms"
+  ],
+  "definition": "Sponges projecting upright from the substrate."
+ },
+ {
+  "code": "10000915",
+  "name": "Branching",
+  "parent": "10000912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms",
+   "Branching"
+  ],
+  "definition": "An erect form divided into multiple branches."
+ },
+ {
+  "code": "10000913",
+  "name": "Laminar",
+  "parent": "10000912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms",
+   "Laminar"
+  ],
+  "definition": "A sponge forming an erect blade or sheet."
+ },
+ {
+  "code": "10000914",
+  "name": "Palmate",
+  "parent": "10000912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms",
+   "Palmate"
+  ],
+  "definition": "A hand-like or flattened branching sponge."
+ },
+ {
+  "code": "10000916",
+  "name": "Simple",
+  "parent": "10000912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms",
+   "Simple"
+  ],
+  "definition": "An erect sponge with a simple unbranched body."
+ },
+ {
+  "code": "10000906",
+  "name": "Stalked",
+  "parent": "10000912",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Erect forms",
+   "Stalked"
+  ],
+  "definition": "An erect sponge supported by a stalk."
+ },
+ {
+  "code": "10000903",
+  "name": "Massive forms",
+  "parent": "10000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Massive forms"
+  ],
+  "definition": "Bulky sponges without a dominant cup or erect-branching shape."
+ },
+ {
+  "code": "10000905",
+  "name": "Balls",
+  "parent": "10000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Massive forms",
+   "Balls"
+  ],
+  "definition": "Approximately spherical sponge bodies."
+ },
+ {
+  "code": "10000908",
+  "name": "Cryptic",
+  "parent": "10000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Massive forms",
+   "Cryptic"
+  ],
+  "definition": "A massive sponge whose main body is concealed or embedded."
+ },
+ {
+  "code": "10000904",
+  "name": "Simple",
+  "parent": "10000903",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Sponges",
+   "Massive forms",
+   "Simple"
+  ],
+  "definition": "A compact massive sponge without the spherical or cryptic specialization."
+ },
+ {
+  "code": "80600901",
+  "name": "Worms",
+  "parent": "80000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms"
+  ],
+  "definition": "Worm-like animals spanning the groups below."
+ },
+ {
+  "code": "36110000",
+  "name": "Acorn worms",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Acorn worms"
+  ],
+  "definition": "Enteropneust worms with an anterior proboscis and collar."
+ },
+ {
+  "code": "17020000",
+  "name": "Echiura",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Echiura"
+  ],
+  "definition": "Spoon worms, often showing an extensible feeding proboscis."
+ },
+ {
+  "code": "13000000",
+  "name": "Flatworms",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Flatworms"
+  ],
+  "definition": "Flattened, unsegmented worm-like animals."
+ },
+ {
+  "code": "15400000",
+  "name": "Penisworms",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Penisworms"
+  ],
+  "definition": "Priapulid worms with a retractile anterior region."
+ },
+ {
+  "code": "22000000",
+  "name": "Polychaetes",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Polychaetes"
+  ],
+  "definition": "Bristle worms, free-moving or tube-dwelling."
+ },
+ {
+  "code": "22000902",
+  "name": "Other polychaetes",
+  "parent": "22000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Polychaetes",
+   "Other polychaetes"
+  ],
+  "definition": "Polychaetes not assigned to the tube-worm category."
+ },
+ {
+  "code": "22000901",
+  "name": "Tube worms",
+  "parent": "22000000",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Polychaetes",
+   "Tube worms"
+  ],
+  "definition": "Polychaetes associated with tubes, often showing a feeding crown."
+ },
+ {
+  "code": "17000000",
+  "name": "Sipuncula",
+  "parent": "80600901",
+  "chain": [
+   "CATAMI",
+   "Biota",
+   "Worms",
+   "Sipuncula"
+  ],
+  "definition": "Peanut worms with a retractile introvert."
+ },
+ {
+  "code": "82000000",
+  "name": "Physical",
+  "parent": null,
+  "chain": [
+   "CATAMI",
+   "Physical"
+  ],
+  "definition": "Seabed material, bedforms and topographic relief."
+ },
+ {
+  "code": "82002000",
+  "name": "Bedforms",
+  "parent": "82000000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms"
+  ],
+  "definition": "The pattern of sediment-surface forms, not the material itself."
+ },
+ {
+  "code": "82002002",
+  "name": "2D",
+  "parent": "82002000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "2D"
+  ],
+  "definition": "Bedforms with approximately parallel, continuous crests."
+ },
+ {
+  "code": "82002003",
+  "name": "Ripples (<10cm height)",
+  "parent": "82002002",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "2D",
+   "Ripples (<10cm height)"
+  ],
+  "definition": "Small sediment ridges below the stated height."
+ },
+ {
+  "code": "82002004",
+  "name": "Waves (>10cm height)",
+  "parent": "82002002",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "2D",
+   "Waves (>10cm height)"
+  ],
+  "definition": "Larger sediment ridges above the stated height."
+ },
+ {
+  "code": "82002006",
+  "name": "3D",
+  "parent": "82002000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "3D"
+  ],
+  "definition": "Bedforms with curved, discontinuous or intersecting crests."
+ },
+ {
+  "code": "82002007",
+  "name": "Ripples (<10cm height)",
+  "parent": "82002006",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "3D",
+   "Ripples (<10cm height)"
+  ],
+  "definition": "Small sediment ridges below the stated height."
+ },
+ {
+  "code": "82002008",
+  "name": "Waves (>10cm height)",
+  "parent": "82002006",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "3D",
+   "Waves (>10cm height)"
+  ],
+  "definition": "Larger sediment ridges above the stated height."
+ },
+ {
+  "code": "82002005",
+  "name": "Bioturbated",
+  "parent": "82002000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "Bioturbated"
+  ],
+  "definition": "Surface reworked by organisms, obscuring regular bedforms."
+ },
+ {
+  "code": "82002001",
+  "name": "None",
+  "parent": "82002000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Bedforms",
+   "None"
+  ],
+  "definition": "No discernible bedform pattern."
+ },
+ {
+  "code": "82003000",
+  "name": "Relief",
+  "parent": "82000000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief"
+  ],
+  "definition": "Seabed elevation variation, separate from substrate identity."
+ },
+ {
+  "code": "82003001",
+  "name": "Flat",
+  "parent": "82003000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "Flat"
+  ],
+  "definition": "A seabed without substantial visible elevation variation."
+ },
+ {
+  "code": "82003005",
+  "name": "High",
+  "parent": "82003000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "High"
+  ],
+  "definition": "High-relief seabed, including walls."
+ },
+ {
+  "code": "82003006",
+  "name": "High (>3m)",
+  "parent": "82003005",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "High",
+   "High (>3m)"
+  ],
+  "definition": "Relief exceeding three metres where scale supports that estimate."
+ },
+ {
+  "code": "82003007",
+  "name": "Wall",
+  "parent": "82003005",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "High",
+   "Wall"
+  ],
+  "definition": "A steep or near-vertical seabed face."
+ },
+ {
+  "code": "82003002",
+  "name": "Low / moderate",
+  "parent": "82003000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "Low / moderate"
+  ],
+  "definition": "Low to intermediate seabed relief."
+ },
+ {
+  "code": "82003003",
+  "name": "Low (<1m)",
+  "parent": "82003002",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "Low / moderate",
+   "Low (<1m)"
+  ],
+  "definition": "Relief below one metre where scale is available."
+ },
+ {
+  "code": "82003004",
+  "name": "Moderate (1-3m)",
+  "parent": "82003002",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Relief",
+   "Low / moderate",
+   "Moderate (1-3m)"
+  ],
+  "definition": "Relief between one and three metres where scale is available."
+ },
+ {
+  "code": "82001000",
+  "name": "Substrate",
+  "parent": "82000000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate"
+  ],
+  "definition": "The material forming the seabed surface."
+ },
+ {
+  "code": "82001001",
+  "name": "Consolidated (hard)",
+  "parent": "82001000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Consolidated (hard)"
+  ],
+  "definition": "Hard rocky substrate in the categories below."
+ },
+ {
+  "code": "82001003",
+  "name": "Boulders",
+  "parent": "82001001",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Consolidated (hard)",
+   "Boulders"
+  ],
+  "definition": "Discrete rocks larger than about 255 mm."
+ },
+ {
+  "code": "82001004",
+  "name": "Cobbles",
+  "parent": "82001001",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Consolidated (hard)",
+   "Cobbles"
+  ],
+  "definition": "Discrete rocks about 65–255 mm across."
+ },
+ {
+  "code": "82001002",
+  "name": "Rock",
+  "parent": "82001001",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Consolidated (hard)",
+   "Rock"
+  ],
+  "definition": "Continuous bedrock or rock outcrop rather than loose individual stones."
+ },
+ {
+  "code": "82001005",
+  "name": "Unconsolidated (soft)",
+  "parent": "82001000",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)"
+  ],
+  "definition": "Loose sediment and loose biogenic material."
+ },
+ {
+  "code": "82001006",
+  "name": "Pebble / gravel",
+  "parent": "82001005",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel"
+  ],
+  "definition": "Loose coarse particles or the biogenic materials grouped below."
+ },
+ {
+  "code": "82001007",
+  "name": "Biologenic",
+  "parent": "82001006",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic"
+  ],
+  "definition": "Biologically produced substrate material; CATAMI spelling retained."
+ },
+ {
+  "code": "82001010",
+  "name": "Barnacle plates",
+  "parent": "82001007",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic",
+   "Barnacle plates"
+  ],
+  "definition": "Loose barnacle skeletal plates."
+ },
+ {
+  "code": "82001008",
+  "name": "Coquina / shellhash",
+  "parent": "82001007",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic",
+   "Coquina / shellhash"
+  ],
+  "definition": "Accumulated shells and shell fragments."
+ },
+ {
+  "code": "82001009",
+  "name": "Coral rubble",
+  "parent": "82001007",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic",
+   "Coral rubble"
+  ],
+  "definition": "Loose fragments of coral skeleton."
+ },
+ {
+  "code": "82001018",
+  "name": "Rhodoliths",
+  "parent": "82001007",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic",
+   "Rhodoliths"
+  ],
+  "definition": "Loose nodules formed by coralline algae."
+ },
+ {
+  "code": "82001017",
+  "name": "Screwshells",
+  "parent": "82001007",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Biologenic",
+   "Screwshells"
+  ],
+  "definition": "Accumulations of elongated, screw-shaped gastropod shells."
+ },
+ {
+  "code": "82001011",
+  "name": "Gravel (2-10mm)",
+  "parent": "82001006",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Gravel (2-10mm)"
+  ],
+  "definition": "Gravel within the stated particle-size interval."
+ },
+ {
+  "code": "82001012",
+  "name": "Pebble (10-64mm)",
+  "parent": "82001006",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Pebble / gravel",
+   "Pebble (10-64mm)"
+  ],
+  "definition": "Pebbles within the stated particle-size interval."
+ },
+ {
+  "code": "82001013",
+  "name": "Sand / mud (<2mm)",
+  "parent": "82001005",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Sand / mud (<2mm)"
+  ],
+  "definition": "Fine unconsolidated particles smaller than two millimetres."
+ },
+ {
+  "code": "82001014",
+  "name": "Coarse sand (with shell fragments)",
+  "parent": "82001013",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Sand / mud (<2mm)",
+   "Coarse sand (with shell fragments)"
+  ],
+  "definition": "Coarse sandy material with visible shell fragments."
+ },
+ {
+  "code": "82001015",
+  "name": "Fine sand (no shell fragments)",
+  "parent": "82001013",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Sand / mud (<2mm)",
+   "Fine sand (no shell fragments)"
+  ],
+  "definition": "Fine sandy material without visible shell fragments."
+ },
+ {
+  "code": "82001016",
+  "name": "Mud / silt (<64um)",
+  "parent": "82001013",
+  "chain": [
+   "CATAMI",
+   "Physical",
+   "Substrate",
+   "Unconsolidated (soft)",
+   "Sand / mud (<2mm)",
+   "Mud / silt (<64um)"
+  ],
+  "definition": "Very fine sediment below the stated particle size."
+ }
+]

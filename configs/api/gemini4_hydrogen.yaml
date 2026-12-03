@@ -1,0 +1,13 @@
+# Closed zero-shot model on Benthic-VLBench (systems z*-vlb_gemini4_hydrogen).
+# Run with python -m benthicsage.api; the key is read only from the OPENROUTER_API_KEY environment variable.
+# Every key under `params` must be in the model's OpenRouter supported_parameters (checked before a run).
+key: gemini4_hydrogen
+base_url: https://openrouter.ai/api/v1
+served_model_name: google/gemini-4-hydrogen  # canonical google/gemini-4-hydrogen-20261112 (2026-11-27)
+provider_slug: google-ai-studio
+reasoning_effort: medium
+reasoning_tokens: 8192  # added to the request's answer budget; max_tokens includes reasoning
+params:
+  seed: 42
+  temperature: 0
+timeout: 600

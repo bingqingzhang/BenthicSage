@@ -1,0 +1,102 @@
+# Benthic-VLBench build and evaluation settings.
+# Paths under the repository are relative to its root. ${BENTHIC_VLBENCH_ROOT} is the dataset folder: every image path
+# in the records and task files is relative to it.
+taxonomy: configs/catami/catami_v1_4_taxonomy.json
+levels: configs/catami/levels.json  # major and fine evaluation levels of point labelling
+macro_classes: configs/catami/macro_classes.json  # classes that point-labelling macro-F1 averages over
+label_maps: configs/label_maps  # source label -> CATAMI path, per source
+survey_regions: configs/survey_regions.csv
+frozen: configs/frozen_build.json  # sha256 of every released benchmark file
+media_root: ${BENTHIC_VLBENCH_ROOT}
+output_dir: ${BENTHIC_VLBENCH_ROOT}/catami_vlbench
+seed: 20261014
+
+# Raw sources, read only by `python -m benthicsage.build records`. Paths are relative to media_root. The released
+# dataset already holds the records built from them; the BenthicNet point manifests, the DeepFish split files and the
+# ReefVitals manifests are intermediate files that are not released.
+sources:
+  benthicnet:
+    root: benthicnet_pure
+    license_table: benthicnet_pure/documentation/all_licenses_refs.csv
+    train_manifest: point_manifests/benthicnet_train.jsonl
+    val_manifest: point_manifests/benthicnet_val.jsonl
+    test_manifest: point_manifests/benthicnet_test.jsonl
+    redistributable: [CC-BY-4.0, CC-BY-3.0, U.S. Public Domain, Open Government Licence - Canada]
+  coralvqa:
+    root: CoralVQA
+    # Only genus-at-position questions whose answer a Seaview point in the named region backs.
+    types: [coral position]
+    license: CC-BY-NC-4.0
+  coralscapes:
+    root: Coralscapes
+    license: Apache-2.0
+    min_component_px: 500  # smaller connected regions are fragments, not individuals
+    min_coral_px: 5000  # coral regions used as box prompts for coral condition
+    min_present_frac: 0.002  # a class counts as present from this share of the image
+    max_unlabelled_frac: 0.25  # absence questions only on images labelled at least this densely
+  cots:  # ReefVitals crown-of-thorns starfish video frames
+    root: reefvitals/cots
+    license: CC-BY-4.0
+    # Two shooting days move from train to test so that the expert points on them are tested; all their frames move.
+    split_overrides: {"20211013": test, "20211010": test}
+    # The official splits share video sequences; frames are regrouped by video (cots_video) and re-split 8:1:1.
+    max_frames_per_video: 40  # evenly spaced over the video
+    empty_frames_per_video: 4  # frames without any box, as zero-count negatives
+    max_side: 1920  # kept frames are copied into the dataset folder at this long side
+  deepfish:
+    root: DeepFish
+    split_manifest: annotations/split_manifest.json  # habitat -> split
+    localization_dir: annotations/localization  # <split>.csv: localization frames with fish counts
+    license: CC-BY-4.0
+    min_frame_gap: 10
+    max_frames_per_clip: 6
+  noaa:
+    root: NOAA-PIFSC-ESD-CORAL-Bleaching-Dataset
+    license: NOAA ESD (no licence stated; images fetched from the official source)
+    split_fractions: [0.8, 0.1, 0.1]  # by site; the official split shares sites across splits
+  coral_disease:  # ReefVitals coral-disease close-ups
+    manifest: reefvitals/coral_disease_manifest.jsonl
+    license: CC-BY-4.0
+    max_side: 1920
+    test_min_share: 0.15  # shooting days go to test until each disease state holds this share of its images
+    val_min_share: 0.10
+    train_only_days: ["2023-09-26"]  # one day holds most skeletal-eroding-band images; it would take most of test
+  coral_health_points:  # ReefVitals expert point annotations with coral states
+    manifest: reefvitals/coral_health_points_manifest.jsonl
+    license: CC-BY-4.0
+    max_side: 1920
+    max_points: 200  # per request, as for BenthicNet
+
+# Task generation. Caps are per class; a class with fewer items keeps all of them.
+tasks:
+  max_questions_per_request: 4  # grouped.json: at most this many questions about one image per request
+  min_luminance: 25  # images with a lower mean grey level (0-255) are too dark to see and are left out
+  point_label:
+    train_images_per_class: 2500  # training images per rarest major group in the image
+    test_images_per_class: 40  # test: images per rarest fine class, from the site-isolated test
+    test_images_per_site: 3
+  habitat:
+    min_points: 10
+    min_share: 0.6
+    min_train: 50  # classes with fewer training or test images are left out
+    min_test: 20
+    cap: {train: 3000, val: 30, test: 150}
+  presence:
+    min_points_for_absence: 50  # point sources: absence only on densely pointed images, major level only
+    min_points_present: 2
+    max_per_image: 3
+    cap: {train: 1500, val: 3, test: 20}  # per query class: this many "yes" and as many "no"
+  locate_count:
+    zero_share: 0.25
+    min_box_side: 10  # images with an individual narrower than 1% of the image are not asked about
+    max_per_image: 2
+    cap: {train: 400, val: 10, test: 50}
+  coral_state:
+    max_per_image: 3
+    train_only_prompts: [expert_point]  # expert-point states: too few per state for val and test
+    min_region_frac: 0.01  # box prompts cover at least 1% of the image
+    cap: {train: 1000, val: 40, test: 150}  # per prompt kind and state; val and test: states of a kind equal
+  coral_qa:
+    min_answer_count: 20
+    min_test: 10
+    cap: {train: 300, val: 10, test: 40}  # per genus

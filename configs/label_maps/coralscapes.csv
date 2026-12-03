@@ -1,0 +1,40 @@
+source_label,catami,state,role,countable,reason
+seagrass,Biota > Seagrasses,,label,no,exact group
+trash,,,ignore,no,anthropogenic; not in CATAMI
+other coral dead,Biota > Cnidaria > Corals > Stony corals,dead,label,no,dead coral skeletons are stony; growth form unknown
+other coral bleached,Biota > Cnidaria > Corals,bleached,label,no,includes bleached soft coral; stop at Corals
+sand,Physical > Substrate > Unconsolidated (soft) > Sand / mud (<2mm),,label,no,loose fine sand
+other coral alive,Biota > Cnidaria > Corals,alive,label,no,includes soft corals and unclassified corals; stop at Corals
+human,,,ignore,no,diver; not seabed
+transect tools,,,ignore,no,survey equipment
+fish,Biota > Fishes,,label,no,fish of all kinds; schools merge into one region so not counted
+algae covered substrate,Biota > Macroalgae,,label,no,turf or macroalgae covering substrate
+other animal,Biota,,ambiguous,no,mixed animals incl. non-COTS sea stars; blocks animal negatives
+unknown hard substrate,Physical > Substrate > Consolidated (hard),,label,no,rock and decomposed skeletons
+background,,,ignore,no,too far or blurry to classify
+dark,,,ignore,no,too dark to classify
+transect line,,,ignore,no,survey equipment
+massive/meandering bleached,Biota > Cnidaria > Corals > Stony corals > Massive,bleached,label,no,massive and meandroid (brain) corals
+massive/meandering alive,Biota > Cnidaria > Corals > Stony corals > Massive,alive,label,no,massive and meandroid (brain) corals
+rubble,Physical > Substrate > Unconsolidated (soft) > Pebble / gravel > Biologenic > Coral rubble,,label,no,coral rubble
+branching bleached,Biota > Cnidaria > Corals > Stony corals > Branching,bleached,label,no,exact form
+branching dead,Biota > Cnidaria > Corals > Stony corals > Branching,dead,label,no,exact form
+millepora,Biota > Cnidaria > Hydrocorals,,label,no,fire coral is a hydrocoral
+branching alive,Biota > Cnidaria > Corals > Stony corals > Branching,alive,label,no,exact form
+massive/meandering dead,Biota > Cnidaria > Corals > Stony corals > Massive,dead,label,no,massive and meandroid (brain) corals
+clam,Biota > Molluscs > Bivalves,,label,yes,giant clams
+acropora alive,Biota > Cnidaria > Corals > Stony corals,alive,label,no,Acropora takes several forms; stop at Stony corals
+sea cucumber,Biota > Echinoderms > Sea cucumbers,,label,yes,exact group
+turbinaria,Biota,,ambiguous,no,Turbinaria is both a coral and an alga genus; blocks biota negatives
+table acropora alive,Biota > Cnidaria > Corals > Stony corals > Tabulate,alive,label,no,tabular Acropora
+sponge,Biota > Sponges,,label,no,growth form not given
+anemone,Biota > Cnidaria > True anemones,,label,yes,exact group
+pocillopora alive,Biota > Cnidaria > Corals > Stony corals > Branching,alive,label,no,Red Sea Pocillopora is branching
+table acropora dead,Biota > Cnidaria > Corals > Stony corals > Tabulate,dead,label,no,tabular Acropora
+meandering bleached,Biota > Cnidaria > Corals > Stony corals > Massive,bleached,label,no,meandroid (brain) corals are massive
+stylophora alive,Biota > Cnidaria > Corals > Stony corals > Branching,alive,label,no,Stylophora is branching
+sea urchin,Biota > Echinoderms > Sea urchins,,label,yes,exact group
+meandering alive,Biota > Cnidaria > Corals > Stony corals > Massive,alive,label,no,meandroid (brain) corals are massive
+meandering dead,Biota > Cnidaria > Corals > Stony corals > Massive,dead,label,no,meandroid (brain) corals are massive
+crown of thorn,Biota > Echinoderms > Sea stars,,label,yes,crown-of-thorns starfish
+dead clam,Biota > Molluscs > Bivalves,,ambiguous,no,empty shell; not a live bivalve but blocks bivalve negatives

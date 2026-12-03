@@ -1,0 +1,254 @@
+{
+  "catami_vlbench_train": {
+    "note": "Training mix: point-labelling requests plus grouped multi-question requests.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_imgnl": {
+    "note": "Training mix for InternVL (newline after the image, as its chat template).",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/all_imgnl.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val": {
+    "note": "Val mix, used only for the val loss during training.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_imgnl": {
+    "note": "Val mix for InternVL (newline after the image).",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/all_imgnl.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_point_label": {
+    "note": "Ablation: train, point_label only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/point_label.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_point_label": {
+    "note": "Ablation: val, point_label only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/point_label.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_habitat": {
+    "note": "Ablation: train, habitat only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/habitat.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_habitat": {
+    "note": "Ablation: val, habitat only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/habitat.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_presence": {
+    "note": "Ablation: train, presence only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/presence.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_presence": {
+    "note": "Ablation: val, presence only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/presence.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_locate_count": {
+    "note": "Ablation: train, locate_count only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/locate_count.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_locate_count": {
+    "note": "Ablation: val, locate_count only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/locate_count.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_coral_state": {
+    "note": "Ablation: train, coral_state only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/coral_state.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_coral_state": {
+    "note": "Ablation: val, coral_state only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/coral_state.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_st_coral_qa": {
+    "note": "Ablation: train, coral_qa only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/single_task/coral_qa.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_st_coral_qa": {
+    "note": "Ablation: val, coral_qa only.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/single_task/coral_qa.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac10": {
+    "note": "Ablation: 10% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac10/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac10_imgnl": {
+    "note": "Ablation for InternVL: 10% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac10/all_imgnl.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac25": {
+    "note": "Ablation: 25% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac25/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac25_imgnl": {
+    "note": "Ablation for InternVL: 25% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac25/all_imgnl.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac50": {
+    "note": "Ablation: 50% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac50/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_frac50_imgnl": {
+    "note": "Ablation for InternVL: 50% of the training images.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/frac50/all_imgnl.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_loso_coralscapes": {
+    "note": "Ablation: train without coralscapes.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/loso_coralscapes/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_loso_coralscapes": {
+    "note": "Ablation: val without coralscapes.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/loso_coralscapes/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_loso_noaa": {
+    "note": "Ablation: train without noaa.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/loso_noaa/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_loso_noaa": {
+    "note": "Ablation: val without noaa.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/loso_noaa/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_train_loso_deepfish": {
+    "note": "Ablation: train without deepfish.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/train/loso_deepfish/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  },
+  "catami_vlbench_val_loso_deepfish": {
+    "note": "Ablation: val without deepfish.",
+    "file_name": "benthic_vlbench/catami_vlbench/tasks/val/loso_deepfish/all.json",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "conversations",
+      "images": "images"
+    }
+  }
+}

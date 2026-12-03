@@ -1,0 +1,431 @@
+{
+  "records": {
+    "benthicnet": {
+      "scenes": 2870,
+      "scenes_in_several_splits": 0,
+      "test_bleached_points": 79,
+      "test_images": 8312,
+      "test_points": 100639,
+      "train_bleached_points": 2079,
+      "train_images": 64933,
+      "train_points": 1183084,
+      "val_bleached_points": 136,
+      "val_images": 1000,
+      "val_points": 14918
+    },
+    "coral_disease": {
+      "scenes": 21,
+      "scenes_in_several_splits": 0,
+      "shooting_days": 21,
+      "test_brown band disease": 23,
+      "test_images": 51,
+      "test_skeletal eroding band": 28,
+      "train_brown band disease": 52,
+      "train_images": 170,
+      "train_skeletal eroding band": 118,
+      "val_brown band disease": 9,
+      "val_images": 26,
+      "val_skeletal eroding band": 17
+    },
+    "coral_health_points": {
+      "images_reusing_benchmark_image": 7,
+      "images_sampled_to_max_points": 6,
+      "scenes": 13,
+      "scenes_in_several_splits": 0,
+      "test_alive_points": 1382,
+      "test_dead_points": 109,
+      "test_images": 18,
+      "test_points": 2328,
+      "test_predation_points": 230,
+      "train_alive_points": 2071,
+      "train_dead_points": 291,
+      "train_images": 35,
+      "train_points": 3964,
+      "train_predation_points": 387,
+      "val_alive_points": 152,
+      "val_dead_points": 4,
+      "val_images": 3,
+      "val_points": 344,
+      "val_predation_points": 55
+    },
+    "coralscapes": {
+      "scenes": 3,
+      "scenes_in_several_splits": 0,
+      "test_images": 392,
+      "test_regions": 3813,
+      "train_images": 1517,
+      "train_regions": 17983,
+      "val_images": 166,
+      "val_regions": 2080
+    },
+    "coralvqa": {
+      "images_dropped_shared_test_site": 2213,
+      "images_not_in_benthicnet": 37,
+      "position_dropped_answer": 2065,
+      "position_dropped_genus_in_question": 7,
+      "position_dropped_no_points": 3099,
+      "position_dropped_unsupported": 830,
+      "scenes": 280,
+      "scenes_in_several_splits": 0,
+      "test_images": 347,
+      "test_questions": 391,
+      "train_images": 2000,
+      "train_questions": 2402,
+      "val_images": 140,
+      "val_questions": 154
+    },
+    "cots": {
+      "scenes": 76,
+      "scenes_in_several_splits": 0,
+      "test_cots_boxes": 533,
+      "test_frames_kept": 390,
+      "test_frames_seen": 5177,
+      "test_scar_boxes": 122,
+      "test_videos": 11,
+      "train_cots_boxes": 1554,
+      "train_frames_kept": 1455,
+      "train_frames_seen": 20581,
+      "train_scar_boxes": 915,
+      "train_videos": 60,
+      "val_cots_boxes": 63,
+      "val_frames_kept": 115,
+      "val_frames_seen": 2994,
+      "val_scar_boxes": 156,
+      "val_videos": 5,
+      "videos": 76
+    },
+    "deepfish": {
+      "scenes": 19,
+      "scenes_in_several_splits": 0,
+      "test_count_frames": 114,
+      "test_seg_frames": 44,
+      "train_count_frames": 361,
+      "train_seg_frames": 180,
+      "val_count_frames": 72,
+      "val_seg_frames": 61
+    },
+    "noaa": {
+      "scenes": 240,
+      "scenes_in_several_splits": 0,
+      "sites": 240,
+      "test_CORAL": 549,
+      "test_CORAL_BL": 184,
+      "train_CORAL": 5054,
+      "train_CORAL_BL": 3129,
+      "val_CORAL": 885,
+      "val_CORAL_BL": 618
+    }
+  },
+  "sha256": {
+    "label_maps/coral_disease.csv": "ae3df96e34181e55f15572c2f0c7c8f3c6c045cc6ad8f57ffd8fd29dad572c9b",
+    "label_maps/coralscapes.csv": "712d76d3f57f69cc3a27bc3a13e5da3d8a237b26d78b6f933433c9ecfcd33c99",
+    "label_maps/coralvqa.csv": "c6c33ce7377ed37235a2cf94e28a2a89fb41f352a15e7a6c9b301367ec1d5b26",
+    "label_maps/cots.csv": "9a218ce943d4c87ccac0495f677b80c9af6b8839cc97976f1c751135b77fc208",
+    "label_maps/deepfish.csv": "f879cba12c46a99aed90182093b13f3aaf8d28b45c9ba46ced04c5f92cf069dc",
+    "label_maps/noaa.csv": "f4dd3cd06588890de698124ac1a5ae56855059cf886355d9330d1b785f4d1f7c",
+    "records/benthicnet.jsonl": "57c71acf59b873f276ab1f533c2b61028c03cd5cb1033cbe26af11959bf93ff4",
+    "records/coral_disease.jsonl": "e3bc285a8a90f97b0a895b62cbf893549d17b9178bac7c32f522bf0230d5160b",
+    "records/coral_health_points.jsonl": "ad90309b94c9abdffcee32289182d468179d6559df547f0545e7a4bf610ab633",
+    "records/coralscapes.jsonl": "08366465de0904870345e335e8cc2a215481f83a6b4123ef26252ffb5f388071",
+    "records/coralvqa.jsonl": "69e5b3c0922275dbdcaf2948a25a04a4811e51e5a47f109fa9df7f179588e4b5",
+    "records/cots.jsonl": "7f300d51ca20d108cebedf8c77ed9eb2fe61c870cb9c5b09d7858a3f12b7e0bd",
+    "records/deepfish.jsonl": "59f965631e802a092fcef45bab33f40ca8dcb10f70ecbd699ff2343c370d022a",
+    "records/noaa.jsonl": "e0f2536dd1606135ed5e61898696c1f1026e6c86922eecebaee41e0b6862aef1",
+    "supplementary/point_label_pool.json": "f2d67b9324f5ddfbb60b7a1a0e0420adfdd25832c2982fb8526db19741c08cc1",
+    "supplementary/single.json": "648a23f688bb93b9734f073fe503e7bb9801331fc19638b4efec647419113e63",
+    "tasks/test/coral_qa.json": "ed6bbdec638a0ebcfa06c32d83f516281c7b3645831a85637d4426dc3a4d139a",
+    "tasks/test/coral_state.json": "965ab301624c55d81ca48b1dbaa91969af4380d3ea3f2f8272498862d1a20826",
+    "tasks/test/grouped.json": "6602c6b093cfa388f1b0ecabf4d5610a4c5c9c740372a39a9a604fc1bb29e4cd",
+    "tasks/test/habitat.json": "3215a26d18c3ad69c83abd765fdbbc18b1169c091d844d16ca9216c25209ae3e",
+    "tasks/test/locate_count.json": "0c28088a2ebb9fcaae9ddb24897e396452f55bf91339917dbf16bc3520c4cc94",
+    "tasks/test/point_label.json": "a777aad82bcfee3bfc8f4ce8f054fbf6a932ac2a3dd9dc977ae2e18da0bf7f1f",
+    "tasks/test/presence.json": "b9dc9f7820effa55900c0e0c792d67f9676947524baac5d86605ab58af258896",
+    "tasks/test/prompts/z1.json": "6f161b7f3d17497ebba0e401cb4812dbf87d6e1a3b0950362614259790445b61",
+    "tasks/test/prompts/z2.json": "4a3a1777f2df7ce133b03a2422b74e611cb072bc3f6d0a0150cc8205cc5be02b",
+    "tasks/train/all.json": "557e2dfce14299f4fa95189772bc6f3466871d79688e49d6bd121c141d539448",
+    "tasks/train/all_imgnl.json": "f8f1f5860d40036bf6586036037a9eb72d232dc990aef7d78ab421037563af2c",
+    "tasks/train/all_meta.jsonl": "ac768953db40546ee18b6fd982af3ea351d389b18bf88407396bdc1a76f0f56e",
+    "tasks/train/coral_qa.json": "627583054457a9674484e49d3a1130f9d33f3aa42136e74925f0246c6715bea9",
+    "tasks/train/coral_state.json": "3ebc212366619d5c775211ae70fec8286f5e811af3369b660ac08cf9442c4159",
+    "tasks/train/frac10/all.json": "c9623f992759e97db822a88c18d0effc68c1599d782c635a04d77fad2799f77a",
+    "tasks/train/frac10/all_imgnl.json": "b5e904979a626293fbfb386dd5d80c9ef74054742e5402509821e3561f6259fb",
+    "tasks/train/frac25/all.json": "67d2743eccc961e65e87f0cd20a90aba4ada7c4c31c4c5e29d41af8dc16d8888",
+    "tasks/train/frac25/all_imgnl.json": "5e3a171a26b80a0e851d299d6047f36bad2becc29e89e01b47f8bc03c72dddc5",
+    "tasks/train/frac50/all.json": "b6be55f955e553fea3acf12089c75b5e58f0c328a1d88c78a000c300e4bd13fc",
+    "tasks/train/frac50/all_imgnl.json": "47a87015b77d94368ba040c642d30f0ff9631cb20f0eff610a1a530f0238204a",
+    "tasks/train/grouped.json": "81ccd650928eaf02930ce7aca09a127d195a0de9d86fe0ed20a9846b4004987f",
+    "tasks/train/habitat.json": "02ee5b6e4c645154abe433340e1d9225244cbb95048b9bf57f97b380281fcd49",
+    "tasks/train/locate_count.json": "f74a25eefa9d493f3621195e4441c6b344b386a39524b70a2d05b506f3b93b2f",
+    "tasks/train/loso_coralscapes/all.json": "3574f81de970bb1551b2bc8249221a4ddbe0e0952f66c813d0ab859c162fc24e",
+    "tasks/train/loso_deepfish/all.json": "98b60aa31a50e3f44c9f86debc551ffa69accfc4cfe6656450a1f3483003f3fe",
+    "tasks/train/loso_noaa/all.json": "a22de5814f0959ec7b3ce64ed24c18adcb5859ad9c1fa1c9c0a96d8e1165a5d9",
+    "tasks/train/point_label.json": "2787fef1040f0a9be821d74de34e68989319a4780c5e80370e44aad56cd2033b",
+    "tasks/train/presence.json": "5254a24b9e3d1871148c51affb053565c4e9773ff53a8b732d52b1a47b233538",
+    "tasks/train/single_task/coral_qa.json": "b8a9e0f2e58b41c7909c679ddb27fe44484d3c902e54ef390771fe0d18c24c39",
+    "tasks/train/single_task/coral_state.json": "e2cde85d3b5559d6a043ba4a5eee31d6de837e3ea74186cdc41da9398bac1f79",
+    "tasks/train/single_task/habitat.json": "43d87878da8b4ab2cf127ace3c4c7c261a801b7b2f2e9ed5794c10ced63a8e15",
+    "tasks/train/single_task/locate_count.json": "b07e288c521f77ed5bb90bae3ca5e232f1f6a278eadebc638444b20a215d5df4",
+    "tasks/train/single_task/point_label.json": "e98f30ab5a4a1e77f1fd1dd38fff883f50929a9280f4de442f9972406d722180",
+    "tasks/train/single_task/presence.json": "25ce677d308f55e9129b6203f420c29f306038f446e39ae0e94ac8a11a1e1072",
+    "tasks/val/all.json": "ce03cb0e7b33c7207770a660c5f8d3a668f17a4ab17b7c912466f75e91ec1d78",
+    "tasks/val/all_imgnl.json": "c78e696fb20745dfe54588796f7627e8f9836be8dbd6fc2ae16a5c321afc3e91",
+    "tasks/val/all_meta.jsonl": "3c35030e7474fb2890e055722b5ee5918eeff5d7ead9e6beaf1945b9d4f87269",
+    "tasks/val/coral_qa.json": "4026ca697a535e11649d26e88655b78a94b18f1e02572b3af80f7bccc0192b7b",
+    "tasks/val/coral_state.json": "5f896952757e0aab43aae6d86b311df73f10a035b3f5f999b070efa3e9219b3d",
+    "tasks/val/grouped.json": "e7aeed583fa5589ff7976f46dfb7fdda484663935c99454a13f5f26b240dfe9c",
+    "tasks/val/habitat.json": "17ae48dab5d364af0b44fa858c42247ae3c1bb56fddafc5d75ce8c1fbeac0af6",
+    "tasks/val/locate_count.json": "1bc31e9cac74c2b9f564da322d8f6d8496b0a87fbdf361ee97d2184cf11abd69",
+    "tasks/val/loso_coralscapes/all.json": "057ab117a35c3e83dd688d71a5f802cbba660682104458ee2ac4074fd4a9ec68",
+    "tasks/val/loso_deepfish/all.json": "4bf1830e4dd9c6ed7aa83d1c60d5668dd4c2444ec296f0ad0e6c5895c7b68d3e",
+    "tasks/val/loso_noaa/all.json": "f58f1d78623a1b037dd555da003d407e8c10b8894567700c2f1f608afc60fa5a",
+    "tasks/val/point_label.json": "747795f78992bc747ff07d629bf6a278b821b94bc7ef432ad45a32df49a4439d",
+    "tasks/val/presence.json": "d4b75074127aeaf78996e55686bd698a5b5127cfbe7857b4d0190d604605f9cb",
+    "tasks/val/prompts/z1.json": "6f161b7f3d17497ebba0e401cb4812dbf87d6e1a3b0950362614259790445b61",
+    "tasks/val/prompts/z2.json": "4a3a1777f2df7ce133b03a2422b74e611cb072bc3f6d0a0150cc8205cc5be02b",
+    "tasks/val/single_task/coral_qa.json": "6352425ff431f87d1adea61375c33185cc4c4afcc864c29f0daa04132ebb1ed2",
+    "tasks/val/single_task/coral_state.json": "7e974cf5b724dc6615a676837eb1eba31fc64ca2da9d04f26dccd29ccb2ed487",
+    "tasks/val/single_task/habitat.json": "9c571496411e82dd376c7265de8a18e74b04c076427d092bf904d3f4b51ddd11",
+    "tasks/val/single_task/locate_count.json": "ec25e0a16e1855dbf0f2e6520bea39875c7af9f92e3e4a0a8bcaa4fb6374abf3",
+    "tasks/val/single_task/point_label.json": "bc2a951cb29c6cc9daae4bfd17da10e9aa7e8c50663a4f6a9fb21b2299a62ed1",
+    "tasks/val/single_task/presence.json": "9608d26bb5ac33845c9b988e6d464cd5ceeeba590277e8b2435d2850986be5a6"
+  },
+  "tasks": {
+    "coral_qa": {
+      "test": {
+        "classes": 5,
+        "images": 133,
+        "largest_class": 40,
+        "questions": 144,
+        "smallest_class": 13,
+        "sources": {
+          "coralvqa": 144
+        }
+      },
+      "train": {
+        "classes": 5,
+        "images": 907,
+        "largest_class": 300,
+        "questions": 984,
+        "smallest_class": 20,
+        "sources": {
+          "coralvqa": 984
+        }
+      },
+      "val": {
+        "classes": 4,
+        "images": 34,
+        "largest_class": 10,
+        "questions": 35,
+        "smallest_class": 5,
+        "sources": {
+          "coralvqa": 35
+        }
+      }
+    },
+    "coral_state": {
+      "test": {
+        "classes": 9,
+        "images": 504,
+        "largest_class": 150,
+        "questions": 570,
+        "smallest_class": 16,
+        "sources": {
+          "benthicnet": 32,
+          "coral_disease": 46,
+          "coralscapes": 192,
+          "noaa": 300
+        }
+      },
+      "train": {
+        "classes": 13,
+        "images": 4315,
+        "largest_class": 1000,
+        "questions": 5150,
+        "smallest_class": 10,
+        "sources": {
+          "benthicnet": 1119,
+          "coral_disease": 170,
+          "coral_health_points": 105,
+          "coralscapes": 1746,
+          "cots": 10,
+          "noaa": 2000
+        }
+      },
+      "val": {
+        "classes": 9,
+        "images": 154,
+        "largest_class": 40,
+        "questions": 181,
+        "smallest_class": 9,
+        "sources": {
+          "benthicnet": 26,
+          "coral_disease": 18,
+          "coralscapes": 57,
+          "noaa": 80
+        }
+      }
+    },
+    "grouped_test": {
+      "point_label_requests": 746,
+      "questions": 1973,
+      "questions_per_request": 1.39,
+      "requests": 1420
+    },
+    "grouped_train": {
+      "point_label_requests": 19648,
+      "questions": 30036,
+      "questions_per_request": 1.31,
+      "requests": 22878
+    },
+    "grouped_val": {
+      "point_label_requests": 998,
+      "questions": 474,
+      "questions_per_request": 1.51,
+      "requests": 313
+    },
+    "habitat": {
+      "test": {
+        "classes": 4,
+        "images": 472,
+        "largest_class": 150,
+        "questions": 472,
+        "smallest_class": 22,
+        "sources": {
+          "benthicnet": 347,
+          "coralscapes": 125
+        }
+      },
+      "train": {
+        "classes": 4,
+        "images": 9059,
+        "largest_class": 3000,
+        "questions": 9059,
+        "smallest_class": 59,
+        "sources": {
+          "benthicnet": 8715,
+          "coralscapes": 344
+        }
+      },
+      "val": {
+        "classes": 4,
+        "images": 96,
+        "largest_class": 30,
+        "questions": 96,
+        "smallest_class": 6,
+        "sources": {
+          "benthicnet": 50,
+          "coralscapes": 46
+        }
+      }
+    },
+    "locate_count": {
+      "test": {
+        "classes": 14,
+        "images": 287,
+        "largest_class": 50,
+        "questions": 301,
+        "smallest_class": 12,
+        "sources": {
+          "coralscapes": 173,
+          "cots": 36,
+          "deepfish": 92
+        }
+      },
+      "train": {
+        "classes": 14,
+        "images": 1387,
+        "largest_class": 400,
+        "questions": 1451,
+        "smallest_class": 36,
+        "sources": {
+          "coralscapes": 498,
+          "cots": 450,
+          "deepfish": 503
+        }
+      },
+      "val": {
+        "classes": 14,
+        "images": 56,
+        "largest_class": 10,
+        "questions": 60,
+        "smallest_class": 1,
+        "sources": {
+          "coralscapes": 29,
+          "cots": 7,
+          "deepfish": 24
+        }
+      }
+    },
+    "point_label": {
+      "test": {
+        "classes": 43,
+        "images": 746,
+        "largest_class": 40,
+        "questions": 746,
+        "smallest_class": 1,
+        "sources": {
+          "benthicnet": 728,
+          "coral_health_points": 18
+        }
+      },
+      "train": {
+        "classes": 17,
+        "images": 19648,
+        "largest_class": 2500,
+        "questions": 19648,
+        "smallest_class": 96,
+        "sources": {
+          "benthicnet": 19613,
+          "coral_health_points": 35
+        }
+      },
+      "val": {
+        "classes": 15,
+        "images": 998,
+        "largest_class": 333,
+        "questions": 998,
+        "smallest_class": 3,
+        "sources": {
+          "benthicnet": 995,
+          "coral_health_points": 3
+        }
+      }
+    },
+    "presence": {
+      "test": {
+        "classes": 60,
+        "images": 352,
+        "largest_class": 20,
+        "questions": 486,
+        "smallest_class": 1,
+        "sources": {
+          "benthicnet": 244,
+          "coralscapes": 242
+        }
+      },
+      "train": {
+        "classes": 62,
+        "images": 11152,
+        "largest_class": 1039,
+        "questions": 13392,
+        "smallest_class": 1,
+        "sources": {
+          "benthicnet": 12434,
+          "coralscapes": 958
+        }
+      },
+      "val": {
+        "classes": 42,
+        "images": 78,
+        "largest_class": 3,
+        "questions": 102,
+        "smallest_class": 1,
+        "sources": {
+          "benthicnet": 44,
+          "coralscapes": 58
+        }
+      }
+    },
+    "train_all": 42526
+  }
+}

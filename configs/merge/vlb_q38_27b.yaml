@@ -1,0 +1,11 @@
+# Merge the BenthicSage Qwen3.8-27B LoRA adapter into its base model (bf16), as used for evaluation.
+# python -m benthicsage.train export configs/merge/vlb_q38_27b.yaml
+model_name_or_path: Qwen/Qwen3.8-27B
+adapter_name_or_path: saves/vlb_q38_27b
+template: qwen3_5
+finetuning_type: lora
+trust_remote_code: true
+export_dir: saves/vlb_q38_27b/merged
+export_size: 5
+export_device: cpu
+export_legacy_format: false

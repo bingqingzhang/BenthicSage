@@ -1,0 +1,11 @@
+# Merge the BenthicSage InternVL3.5-8B LoRA adapter into its base model (bf16), as used for evaluation.
+# python -m benthicsage.train export configs/merge/vlb_ivl35_8b.yaml
+model_name_or_path: OpenGVLab/InternVL3_5-8B-HF
+adapter_name_or_path: saves/vlb_ivl35_8b
+template: intern_vl_nosystem
+finetuning_type: lora
+trust_remote_code: true
+export_dir: saves/vlb_ivl35_8b/merged
+export_size: 5
+export_device: cpu
+export_legacy_format: false

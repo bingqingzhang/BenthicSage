@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benthicsage"
+version = "1.0.0"
+description = "Benthic-VLBench and BenthicSage: CATAMI-grounded vision-language models for benthic imagery"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+# Benchmark build, scoring, statistics and the inference client.
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+# Rebuilding the records from the raw source datasets.
+build = ["pyarrow>=15.0", "scipy>=1.11"]
+# Fine-tuning and LoRA merging (versions used for the paper). Install in its own environment.
+train = [
+    "llamafactory @ git+https://github.com/hiyouga/LLaMA-Factory.git@053d43c0ac33872d4581fe384633b2ca54e711a8",
+    "torch==2.6.0",
+    "transformers==5.6.0",
+    "peft==0.18.1",
+    "accelerate==1.11.0",
+    "deepspeed==0.18.4",
+    "datasets==4.0.0",
+]
+# Serving models for evaluation (versions used for the paper). Install in its own environment.
+serve = ["vllm==0.27.1", "transformers==5.15.0"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[tool.setuptools]
+packages = ["benthicsage"]
+
+[tool.ruff]
+line-length = 119
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["B905", "E501", "E731"]
+
+[tool.ruff.lint.isort]
+lines-after-imports = 2
+known-first-party = ["benthicsage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

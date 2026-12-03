@@ -1,0 +1,63 @@
+kind,source_label,catami,reason
+genus,Porites,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Acropora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Pocillopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Montipora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Stylophora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Orbicella,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Pavona,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Lobophyllia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Siderastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Favites,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Pseudodiploria,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Astreopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Madracis,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Cyphastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Montastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Echinopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Agaricia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Colpophyllia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Goniastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Leptoseris,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Diploria,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Alveopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Galaxea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Leptastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Turbinaria,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Meandrina,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Goniopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Hydnophora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Isopora,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Acanthastrea,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Favia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Mycetophyllia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Eusmilia,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus,Merulina,Biota > Cnidaria > Corals > Stony corals,scleractinian genus; growth form varies within genus
+genus_alias,Orcbicella,Orbicella,typo in CoralVQA
+genus_alias,Porties,Porites,typo in CoralVQA
+form,Branching,Biota > Cnidaria > Corals > Stony corals > Branching,free-text growth form to CATAMI form
+form,Branched,Biota > Cnidaria > Corals > Stony corals > Branching,free-text growth form to CATAMI form
+form,Branch,Biota > Cnidaria > Corals > Stony corals > Branching,free-text growth form to CATAMI form
+form,Bushy,Biota > Cnidaria > Corals > Stony corals > Branching,free-text growth form to CATAMI form
+form,Massive,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Boulder,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Mound,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Mounding,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Mounded,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Domed,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Dome,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Dome-shaped,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Brain-like,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Brain,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Round,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Rounded,Biota > Cnidaria > Corals > Stony corals > Massive,free-text growth form to CATAMI form
+form,Encrusting,Biota > Cnidaria > Corals > Stony corals > Encrusting,free-text growth form to CATAMI form
+form,Platy,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Plate-like,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Platelike,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Foliaceous,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Foliose,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Plating,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Leaf-like,Biota > Cnidaria > Corals > Stony corals > Foliose / plate,free-text growth form to CATAMI form
+form,Columnar,Biota > Cnidaria > Corals > Stony corals > Columnar,free-text growth form to CATAMI form
+form,Tabular,Biota > Cnidaria > Corals > Stony corals > Tabulate,free-text growth form to CATAMI form
