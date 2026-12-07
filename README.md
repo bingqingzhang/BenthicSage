@@ -1,20 +1,32 @@
 # BenthicSage and Benthic-VLBench
 
-Code for **Benthic-VLBench**, a benchmark of six benthic image-understanding tasks whose answers are labels of the
-[CATAMI](https://catami.org/) v1.4 classification scheme, and for **BenthicSage**, vision-language models fine-tuned
-on it. The repository builds the benchmark, trains and serves the models, scores predictions, and reproduces the
-result tables of the paper with paired bootstrap intervals and Holm-corrected P values.
+**Benthic-VLBench** is a CATAMI-aligned benchmark for benthic image analysis. It unites five public datasets and the
+expert-annotated ReefVitals imagery under the [CATAMI](https://catami.org/) v1.4 classification scheme, across six
+monitoring tasks and 38,146 site-isolated images. The imagery is predominantly Australian and spans tropical coral
+reefs, temperate reefs and associated fish. **BenthicSage** is a family of open-weight vision-language foundation
+models trained on it.
 
-| Task | Question | Metrics |
-|---|---|---|
-| Point labelling | CATAMI label path at each numbered point of an image | accuracy and macro-F1 at the major and fine level |
-| Habitat | CATAMI major group covering most of the seabed | accuracy, macro-F1 |
-| Presence | Is a CATAMI class (with everything below it) in the image? | balanced accuracy, macro-F1 |
-| Locate and count | Boxes and count of every individual of a CATAMI class | F1 at IoU 0.5, count MAE |
-| Coral condition | CATAMI path and condition of the coral at a point, in a box or in a close-up | state macro-F1, form accuracy |
-| Coral QA | Genus of the coral at a named position | accuracy, macro-F1 |
+This repository builds the benchmark, trains and serves the models, scores predictions, and reproduces the result
+tables of the paper with paired bootstrap intervals and Holm-corrected P values.
 
-Splits are isolated by scene (survey site, video or shooting day): no site appears in more than one split.
+Paper: *CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis* (link to follow)
+
+![Overview of Benthic-VLBench and BenthicSage](assets/benthic_vlbench_overview.png)
+
+*Benthic-VLBench and BenthicSage. **a**, the six monitoring tasks, grouped into three themes, with one example question and CATAMI answer each. **b**, test questions by source, questions per split and CATAMI depth of the answers. **c**, multi-task LoRA training, and one answer before and after training. **d**, test scores of the four BenthicSage models and their zero-shot base models.*
+
+## Tasks
+
+| Theme | Task | Question | Metrics | Task file |
+|---|---|---|---|---|
+| Seabed cover | Habitat identification | CATAMI major group covering most of the seabed | accuracy, macro-F1 | `habitat` |
+| Seabed cover | Benthic cover | CATAMI label path at each numbered point | accuracy and macro-F1, major and fine level | `point_label` |
+| Occurrence and abundance | Organism occurrence | Is a CATAMI class, with every class below it, present? | balanced accuracy, macro-F1 | `presence` |
+| Occurrence and abundance | Fauna detection | Box and count every individual of a CATAMI animal class | F1 at IoU 0.5, count MAE | `locate_count` |
+| Coral status | Coral health | CATAMI path and health state of a coral at a point, in a box or in a close-up | health-state macro-F1, form accuracy | `coral_state` |
+| Coral status | Coral identification | Genus of the coral at a named position | accuracy, macro-F1 | `coral_qa` |
+
+Splits are isolated by scene (survey site, video or sampling day): no scene appears in more than one split.
 
 ## Release
 
@@ -129,7 +141,7 @@ The task files are derived deterministically from the records:
 
 ```bash
 python -m benthicsage.build tasks            # the six tasks and the grouped requests
-python -m benthicsage.build supplementary    # one-question requests and the whole point-labelling test pool
+python -m benthicsage.build supplementary    # one-question requests and the whole benthic cover test pool
 python -m benthicsage.build prompts          # z1 / z2 references
 python -m benthicsage.build single-task      # ablation training sets
 python -m benthicsage.build subsample
@@ -165,6 +177,4 @@ tests/           pytest; tests on the built benchmark run when BENTHIC_VLBENCH_R
 
 ## Citation
 
-```bibtex
-<CITATION>
-```
+Citation details will be added once the paper is available.
