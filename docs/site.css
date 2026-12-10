@@ -34,7 +34,7 @@ a:active { color: var(--color-accent-hi); }
 
 /* Nav: floating pill */
 .pill-nav { position: absolute; top: var(--space-md); left: 0; right: 0; z-index: var(--z-sticky-nav); }
-.pill-nav nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); width: fit-content; max-width: 100%; min-height: 56px; padding: var(--space-2xs) var(--space-2xs) var(--space-2xs) var(--space-lg); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-light) 88%, transparent); box-shadow: var(--edge-light), var(--shadow-card); }
+.pill-nav nav { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); width: fit-content; max-width: 100%; min-height: 56px; padding: var(--space-2xs) var(--space-lg); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-light) 88%, transparent); box-shadow: var(--edge-light), var(--shadow-card); }
 .wordmark { display: inline-flex; align-items: center; gap: var(--space-xs); font: 400 var(--text-lg)/1 var(--font-display); letter-spacing: -0.01em; color: var(--color-ink); text-decoration: none; }
 .wordmark::before { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--color-accent); }
 .pill-nav ul { display: flex; gap: var(--space-lg); margin: 0; padding: 0; list-style: none; align-items: center; }
