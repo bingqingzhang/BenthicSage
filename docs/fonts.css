@@ -1,0 +1,5 @@
+/* Self-hosted faces (SIL Open Font License 1.1, licences in static/fonts) */
+@font-face { font-family: "Funnel Display"; font-style: normal; font-weight: 300; font-display: swap; src: url("static/fonts/funnel-display-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Funnel Display"; font-style: normal; font-weight: 400; font-display: swap; src: url("static/fonts/funnel-display-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Funnel Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("static/fonts/funnel-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Funnel Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("static/fonts/funnel-sans-latin-500-normal.woff2") format("woff2"); }

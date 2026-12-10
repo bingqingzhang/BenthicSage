@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benthic-VLBench and BenthicSage</title>
+<meta name="description" content="A CATAMI-aligned benchmark and open-weight vision-language foundation models for benthic image analysis.">
+<meta property="og:title" content="Benthic-VLBench and BenthicSage">
+<meta property="og:description" content="A CATAMI-aligned benchmark and open-weight vision-language foundation models for benthic image analysis.">
+<meta property="og:image" content="https://bingqingzhang.github.io/BenthicSage/static/img/dataset_overview.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="static/fonts/funnel-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="static/fonts/funnel-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="pill-nav">
+  <div class="container">
+    <nav aria-label="Main">
+      <a class="wordmark" href="#top" aria-label="BenthicSage, back to top">BenthicSage</a>
+      <ul>
+        <li class="wide"><a href="#stages">How it works</a></li>
+        <li class="wide"><a href="#resources">Downloads</a></li>
+        <li class="keep"><a href="#citation">Cite</a></li>
+        <li class="keep"><a href="https://github.com/bingqingzhang/BenthicSage">Code</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="title">
+  <canvas class="light" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero__text">
+      <h1 id="title"><span class="nobr">Benthic-VLBench</span><br> and BenthicSage</h1>
+      <p class="lead">A CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis.</p>
+      <div class="actions">
+        <span class="btn" role="link" aria-disabled="true" title="The preprint link will be added once it is posted">arXiv <span class="when">TBD</span></span>
+        <a class="btn" href="https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench">Dataset</a>
+        <a class="btn" href="https://huggingface.co/collections/bingqingzhang/benthicsage">Models</a>
+        <a class="btn btn--primary" href="https://github.com/bingqingzhang/BenthicSage">Code</a>
+      </div>
+      <div class="byline">
+        <ul class="authors" aria-label="Authors">
+          <li>Bingqing Zhang<sup>1,2</sup></li>
+          <li>Yang Li<sup>2</sup></li>
+          <li>Brano Kusy<sup>2</sup></li>
+          <li>Russ Babcock<sup>3</sup></li>
+          <li>Andy Steven<sup>3</sup></li>
+          <li>Joey Crosswell<sup>3</sup></li>
+          <li>Sutinee Sinutok<sup>4,5</sup></li>
+          <li>Ponlachart Chotikarn<sup>4,5</sup></li>
+          <li>Mathinee Yucharoen<sup>4,5</sup></li>
+          <li>Xue Li<sup>1</sup></li>
+          <li>Sen Wang<sup>1</sup></li>
+          <li>Jiajun Liu<sup>2,1<span class="star">*</span></sup></li>
+        </ul>
+        <p class="byline__note"><span class="star" aria-hidden="true">*</span>&nbsp;Corresponding author</p>
+      </div>    </div>
+    <figure class="hero__visual clear">
+      <a href="static/img/dataset_overview.webp" aria-label="Open the overview figure at full size"><img src="static/img/dataset_overview.webp" alt="Six task cards with example seafloor images, questions and CATAMI answers, benchmark composition charts, the training scheme and scores before and after training" width="2167" height="2214" fetchpriority="high"></a>
+      <figcaption>Six monitoring tasks in three themes, the benchmark’s composition, multi-task training and test scores.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--gap" id="abstract" aria-labelledby="abstract-h">
+  <div class="container abstract">
+    <div class="body">
+      <h2 id="abstract-h">Abstract</h2>
+      <p>Benthic surveys collect images faster than experts can annotate them. To close this gap, automated annotation must produce comparable outputs, which requires a shared taxonomic standard such as CATAMI (Collaborative and Automated Tools for Analysis of Marine Imagery). Vision-language models could provide such annotation across many tasks. However, these models lack CATAMI grounding, which public datasets cannot supply because their labels are incompatible. Here, we introduce Benthic-VLBench, uniting five public datasets and expert-annotated ReefVitals imagery under CATAMI across six monitoring tasks and 38,146 mostly Australian, site-isolated images. On it, we train BenthicSage open-weight foundation models. Label prompts alone do not match this training, because proprietary models trail BenthicSage by 14 to 51 percentage points on benthic cover, habitat identification and coral health. One compact model performs comparably to six task-specific models at 20 to 120 times lower cost than proprietary models. Its site-level cover tracks reference cover for seven of eight major groups. Rare growth forms and small fauna remain challenging. These open resources give monitoring programmes an extensible benchmark for comparable benthic records.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>38,146</dt><dd>site-isolated images from six collections</dd></div>
+      <div><dt>6</dt><dd>monitoring tasks in three themes</dd></div>
+      <div><dt>4</dt><dd>open-weight BenthicSage models, 4B to 27B</dd></div>
+      <div><dt>7 of 8</dt><dd>CATAMI major groups where site-level cover tracks reference cover</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div id="stages">
+
+<section class="section section--gap section--alt" id="benchmark" aria-labelledby="s1">
+  <div class="container stage">
+    <div class="head">
+      <h2 id="s1">1. Six sources, one CATAMI vocabulary</h2>
+      <p>Five public datasets (BenthicNet, CoralVQA, Coralscapes, DeepFish and NOAA coral bleaching patches) and our ReefVitals collection are mapped to CATAMI v1.4. ReefVitals adds crown-of-thorns starfish survey videos, close-up photographs of coral disease and routine expert point annotations. Our marine scientists reviewed every mapping.</p>
+    </div>
+    <figure class="plate">
+      <a class="plate__frame" href="static/img/method_overview.webp" aria-label="Open the construction figure at full size"><img src="static/img/method_overview.webp" alt="Construction pipeline from source datasets through CATAMI mapping, cleaning and scene-isolated splits to task construction and evaluation" width="2165" height="2468" loading="lazy"></a>
+      <figcaption><b>Construction and evaluation.</b> Source datasets, CATAMI mapping, cleaning, scene-isolated splits, task construction and the evaluation protocol.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--gap" id="construction" aria-labelledby="s2">
+  <div class="container stage stage--wide">
+    <div class="head">
+      <h2 id="s2">2. Built without leaks, scored strictly</h2>
+      <p>No survey site, video or sampling day appears in two splits. Every answer is scored by strict CATAMI path matching, and differences between systems carry paired bootstrap intervals.</p>
+    </div>
+    <div class="pair">
+      <div class="table-scroll" tabindex="0" role="region" aria-label="The six tasks">
+        <table class="ledger">
+          <thead><tr><th scope="col">Task</th><th scope="col">What the model answers</th><th scope="col">Metrics</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Habitat identification<br><span class="theme">Seabed cover</span></th><td>CATAMI major group covering most of the seabed</td><td>Accuracy, macro-F1</td></tr>
+            <tr><th scope="row">Benthic cover<br><span class="theme">Seabed cover</span></th><td>CATAMI label path at each numbered point</td><td>Category cover and growth form accuracy, macro-F1</td></tr>
+            <tr><th scope="row">Organism occurrence<br><span class="theme">Occurrence and abundance</span></th><td>Whether a CATAMI class, including every class below it, is present</td><td>Balanced accuracy, macro-F1</td></tr>
+            <tr><th scope="row">Fauna detection<br><span class="theme">Occurrence and abundance</span></th><td>Box and count every individual of a CATAMI animal class</td><td>F1 at IoU 0.5, count MAE</td></tr>
+            <tr><th scope="row">Coral health<br><span class="theme">Coral status</span></th><td>CATAMI path and health state of a coral at a point, in a box or in a close-up</td><td>Health-state macro-F1, form accuracy</td></tr>
+            <tr><th scope="row">Coral identification<br><span class="theme">Coral status</span></th><td>Genus of the coral at a named position</td><td>Accuracy, macro-F1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="plate">
+        <a class="plate__frame" href="static/img/evaluation_settings.webp" aria-label="Open the evaluation settings figure at full size"><img src="static/img/evaluation_settings.webp" alt="Matrix of the inputs each evaluation setting receives" width="2167" height="1067" loading="lazy"></a>
+        <figcaption><b>Evaluation settings.</b> Two image-free baselines; zero-shot models with plain prompts (Z0), with the CATAMI label list (Z1) or with the list plus one text example per task (Z2); and BenthicSage models trained with LoRA.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--gap section--alt" id="results" aria-labelledby="s3">
+  <div class="container stage stage--wide">
+    <div class="head">
+      <h2 id="s3">3. One model for six tasks</h2>
+      <p>Four open-weight models, 4B to 27B, are trained with one shared LoRA recipe. Label prompts alone fall short: proprietary models trail BenthicSage by 14 to 51 percentage points on benthic cover, habitat identification and coral health.</p>
+    </div>
+    <figure class="plate">
+      <a class="plate__frame" href="static/img/overall_results.webp" aria-label="Open the results figure at full size"><img src="static/img/overall_results.webp" alt="Score table and bar charts for every system on all six tasks, and the gain from training" width="2165" height="2283" loading="lazy"></a>
+      <figcaption><b>Zero-shot and trained performance.</b> Every metric for image-free baselines, open-weight and proprietary models prompted zero-shot (Z0), and the four BenthicSage models; the main metric of each task with 95% bootstrap intervals; and the gain from training over zero-shot prompting.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--gap" id="monitoring" aria-labelledby="s4">
+  <div class="container stage stage--flip">
+    <div class="head">
+      <h2 id="s4">4. From points to site cover</h2>
+      <p>Summed over 364 test sites, predicted cover tracks reference cover for seven of eight CATAMI major groups, the level routine reef-health reporting uses. One compact model performs comparably to six task-specific models at 20 to 120 times lower cost than proprietary models.</p>
+    </div>
+    <figure class="plate">
+      <a class="plate__frame" href="static/img/monitoring.webp" aria-label="Open the monitoring figure at full size"><img src="static/img/monitoring.webp" alt="Reference against predicted cover for eight CATAMI major groups, inference cost and accuracy by ocean region" width="2165" height="2346" loading="lazy"></a>
+      <figcaption><b>From points to monitoring records.</b> Reference against predicted cover for eight CATAMI major groups at all 364 test sites, inference cost and speed against proprietary models, and accuracy by ocean region.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--gap section--alt" id="limits" aria-labelledby="s5">
+  <div class="container stage stage--wide">
+    <div class="head">
+      <h2 id="s5">5. Where it still misses</h2>
+      <p>Rare growth forms, small or crowded fauna and partly bleached corals remain hard, so the benchmark is far from saturated at fine taxonomic depth.</p>
+    </div>
+    <figure class="plate">
+      <a class="plate__frame" href="static/img/case_studies.webp" aria-label="Open the case studies figure at full size"><img src="static/img/case_studies.webp" alt="Two test cases per task, one that training fixes and one that stays wrong" width="2165" height="1570" loading="lazy"></a>
+      <figcaption><b>Representative test cases.</b> For each task, one case that training fixes and one that remains wrong.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</div>
+
+<section class="section section--gap" id="resources" aria-labelledby="releases-h">
+  <div class="container">
+    <div class="head">
+      <h2 id="releases-h">Code, data and weights</h2>
+      <p>Everything the paper reports can be rebuilt from these releases.</p>
+    </div>
+    <ul class="lanes">
+      <li class="lane"><div class="lane__name"><a href="https://github.com/bingqingzhang/BenthicSage">BenthicSage code</a></div><p>Benchmark construction, training, inference, scoring, paired bootstrap statistics and the CATAMI v1.4 mapping tables</p><span class="lic">Apache-2.0</span></li>
+      <li class="lane"><div class="lane__name"><a href="https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench">Benthic-VLBench</a></div><p>Annotations, split manifests, task files, evaluation outputs and raw predictions; source images keep their own licences</p><span class="lic">CC BY 4.0</span></li>
+      <li class="lane"><div class="lane__name"><a href="https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B">BenthicSage Qwen3.5-9B</a></div><p>Merged weights, or the <a href="https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B-LoRA">LoRA adapter</a></p><span class="lic">Apache-2.0</span></li>
+      <li class="lane"><div class="lane__name"><a href="https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA">BenthicSage Qwen3.5-4B</a></div><p>LoRA adapter</p><span class="lic">Apache-2.0</span></li>
+      <li class="lane"><div class="lane__name"><a href="https://huggingface.co/bingqingzhang/BenthicSage-InternVL3.5-8B-LoRA">BenthicSage InternVL3.5-8B</a></div><p>LoRA adapter</p><span class="lic">Apache-2.0</span></li>
+      <li class="lane"><div class="lane__name"><a href="https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.8-27B-LoRA">BenthicSage Qwen3.8-27B</a></div><p>LoRA adapter</p><span class="lic">Apache-2.0</span></li>
+    </ul>
+    <p class="fine">Use of the weights is also subject to the licence of each base model. NOAA coral bleaching patches are not redistributed and are fetched with a script in the code repository. All four adapters are gathered in the <a href="https://huggingface.co/collections/bingqingzhang/benthicsage">BenthicSage collection</a>.</p>
+  </div>
+</section>
+
+<section class="lit" id="citation" aria-labelledby="cite-h">
+  <canvas class="light" aria-hidden="true"></canvas>
+  <div class="container cite">
+    <div class="cite__head clear">
+      <h2 id="cite-h">Cite this work</h2>
+      <p>The arXiv link and final entry follow once the preprint is posted.</p>
+    </div>
+    <div class="bib clear">
+      <button class="copy btn" type="button" onclick="copyBib()">Copy</button>
+      <pre id="bib">@article{zhang_benthicsage_tbd,
+  title  = {CATAMI-aligned benchmark and vision-language
+            foundation models for benthic image analysis},
+  author = {Zhang, Bingqing and Li, Yang and Kusy, Brano and
+            Babcock, Russ and Steven, Andy and Crosswell, Joey and
+            Sinutok, Sutinee and Chotikarn, Ponlachart and
+            Yucharoen, Mathinee and Li, Xue and Wang, Sen and
+            Liu, Jiajun},
+  note   = {Preprint, link to be added (TBD)}
+}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="foot__mast">BenthicSage</p>
+    <ul class="foot__links">
+      <li><a href="#abstract">Abstract</a></li>
+      <li><a href="#citation">BibTeX</a></li>
+      <li><a href="https://github.com/bingqingzhang/BenthicSage">GitHub repository</a></li>
+      <li><a href="https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench">Benthic-VLBench on Hugging Face</a></li>
+      <li><a href="https://huggingface.co/collections/bingqingzhang/benthicsage">BenthicSage collection</a></li>
+    </ul>
+    <div class="colophon" id="affiliations">
+      <ol>
+        <li>The University of Queensland</li>
+        <li>CSIRO Technology</li>
+        <li>CSIRO Environment</li>
+        <li>Faculty of Environmental Management, Prince of Songkla University</li>
+        <li>Coastal Oceanography and Climate Change Research Center, Prince of Songkla University</li>
+      </ol>
+      <p>We thank CSIRO and the Australian Institute of Marine Science for the crown-of-thorns starfish survey videos, and CSIRO for computing on the Virga cluster. Supported by the Great Barrier Reef Foundation, CSIRO, the Office of the Ministry of Higher Education, Science, Research and Innovation, Thailand, and the Australian Research Council. CATAMI stands for Collaborative and Automated Tools for Analysis of Marine Imagery.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="static/caustics.js" defer></script>
+<script>
+  function copyBib() {
+    var pre = document.getElementById('bib');
+    var btn = document.querySelector('.copy');
+    var done = function (label) { btn.textContent = label; setTimeout(function () { btn.textContent = 'Copy'; }, 1500); };
+    if (!navigator.clipboard) { done('Select and copy'); return; }
+    navigator.clipboard.writeText(pre.innerText).then(function () { done('Copied'); }, function () { done('Select and copy'); });
+  }
+</script>
+</body>
+</html>

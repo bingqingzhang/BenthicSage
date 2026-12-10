@@ -11,6 +11,8 @@ tables of the paper with paired bootstrap intervals and Holm-corrected P values.
 
 Paper: *CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis* (link to follow)
 
+Project page: https://bingqingzhang.github.io/BenthicSage/
+
 ![Overview of Benthic-VLBench and BenthicSage](assets/benthic_vlbench_overview.png)
 
 *Benthic-VLBench and BenthicSage. **a**, the six monitoring tasks, grouped into three themes, with one example question and CATAMI answer each. **b**, test questions by source, questions per split and CATAMI depth of the answers. **c**, multi-task LoRA training, and one answer before and after training. **d**, test scores of the four BenthicSage models and their zero-shot base models.*
