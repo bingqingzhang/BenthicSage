@@ -35,12 +35,12 @@ Splits are isolated by scene (survey site, video or sampling day): no scene appe
 | Item | Where |
 |---|---|
 | Code | this repository (Apache-2.0) |
-| Dataset: records, task files, splits, images, raw predictions | [bingqingzhang/Benthic-VLBench](https://huggingface.co/datasets/bingqingzhang/Benthic-VLBench) |
-| BenthicSage Qwen3.5-9B, merged bf16 weights | [bingqingzhang/BenthicSage-Qwen3.5-9B](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B) |
-| BenthicSage Qwen3.5-4B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA) |
-| BenthicSage Qwen3.5-9B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.5-9B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.5-9B-LoRA) |
-| BenthicSage InternVL3.5-8B, LoRA adapter | [bingqingzhang/BenthicSage-InternVL3.5-8B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-InternVL3.5-8B-LoRA) |
-| BenthicSage Qwen3.8-27B, LoRA adapter | [bingqingzhang/BenthicSage-Qwen3.8-27B-LoRA](https://huggingface.co/bingqingzhang/BenthicSage-Qwen3.8-27B-LoRA) |
+| Dataset: records, task files, splits, images, raw predictions | [CSIRO-PhysicalAI/Benthic-VLBench](https://huggingface.co/datasets/CSIRO-PhysicalAI/Benthic-VLBench) |
+| BenthicSage Qwen3.5-9B, merged bf16 weights | [CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B) |
+| BenthicSage Qwen3.5-4B, LoRA adapter | [CSIRO-PhysicalAI/BenthicSage-Qwen3.5-4B-LoRA](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-4B-LoRA) |
+| BenthicSage Qwen3.5-9B, LoRA adapter | [CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B-LoRA](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B-LoRA) |
+| BenthicSage InternVL3.5-8B, LoRA adapter | [CSIRO-PhysicalAI/BenthicSage-InternVL3.5-8B-LoRA](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-InternVL3.5-8B-LoRA) |
+| BenthicSage Qwen3.8-27B, LoRA adapter | [CSIRO-PhysicalAI/BenthicSage-Qwen3.8-27B-LoRA](https://huggingface.co/CSIRO-PhysicalAI/BenthicSage-Qwen3.8-27B-LoRA) |
 
 ## Installation
 
@@ -62,7 +62,7 @@ Download the dataset to `data/benthic_vlbench` (or anywhere, and point `BENTHIC_
 coral-bleaching patches are not redistributed; the script fetches them from NOAA's own release and checks each one:
 
 ```bash
-hf download bingqingzhang/Benthic-VLBench --repo-type dataset --local-dir data/benthic_vlbench
+hf download CSIRO-PhysicalAI/Benthic-VLBench --repo-type dataset --local-dir data/benthic_vlbench
 export BENTHIC_VLBENCH_ROOT=$PWD/data/benthic_vlbench
 python scripts/download_noaa.py       # NOAA patches, each checked against its sha256
 python -m benthicsage.build verify    # sha256 of every record, task and request file against configs/frozen_build.json
@@ -85,7 +85,7 @@ benthic_vlbench/
 Serve the model with vLLM, then send every test request (greedy decoding, no thinking):
 
 ```bash
-scripts/serve_vllm.sh bingqingzhang/BenthicSage-Qwen3.5-9B &       # or any base model; add a tensor-parallel size
+scripts/serve_vllm.sh CSIRO-PhysicalAI/BenthicSage-Qwen3.5-9B &       # or any base model; add a tensor-parallel size
 python -m benthicsage.infer --tasks-dir $BENTHIC_VLBENCH_ROOT/catami_vlbench/tasks/test \
     --media-root $BENTHIC_VLBENCH_ROOT --model benthicsage --mode t --out predictions/my_model/test.jsonl
 python -m benthicsage.score --predictions predictions/my_model/test.jsonl --out my_model_report.json
@@ -103,7 +103,7 @@ python -m benthicsage.api --model-config configs/api/gpt62_sol.yaml --prompt-var
 The LoRA adapters are merged into their base model before serving:
 
 ```bash
-hf download bingqingzhang/BenthicSage-Qwen3.5-4B-LoRA --local-dir saves/vlb_q35_4b
+hf download CSIRO-PhysicalAI/BenthicSage-Qwen3.5-4B-LoRA --local-dir saves/vlb_q35_4b
 python -m benthicsage.train export configs/merge/vlb_q35_4b.yaml    # writes saves/vlb_q35_4b/merged
 ```
 
