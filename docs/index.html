@@ -21,8 +21,10 @@
     <nav aria-label="Main">
       <a class="wordmark" href="#top" aria-label="BenthicSage, back to top">BenthicSage</a>
       <ul>
-        <li class="wide"><a href="#stages">How it works</a></li>
+        <li class="wide"><a href="#tasks">Tasks</a></li>
+        <li class="wide"><a href="#benchmark">Benchmark</a></li>
         <li class="wide"><a href="#reefvitals">ReefVitals</a></li>
+        <li class="wide"><a href="#results">Results</a></li>
         <li class="wide"><a href="#resources">Downloads</a></li>
         <li class="keep"><a href="#citation">Cite</a></li>
         <li class="keep"><a href="https://github.com/bingqingzhang/BenthicSage">Code</a></li>
@@ -77,9 +79,17 @@
         </ol>
         <p class="byline__note"><span class="star" aria-hidden="true">*</span>&nbsp;Corresponding author</p>
       </div>    </div>
-    <figure class="hero__visual clear">
-      <a href="static/img/dataset_overview.webp" aria-label="Open the overview figure at full size"><img src="static/img/dataset_overview.webp" alt="Six task cards with example seafloor images, questions and CATAMI answers, benchmark composition charts, the training scheme and scores before and after training" width="2167" height="2214" fetchpriority="high"></a>
-      <figcaption>Six monitoring tasks in three themes, the benchmark’s composition, multi-task training and test scores.</figcaption>
+    <figure class="hero__visual demo clear">
+      <div class="demo__stage">
+        <img src="static/img/tasks/coral_state_fixed.webp" width="1400" height="700" alt="Bleached massive coral beside a survey marker, with a box around it" fetchpriority="high">
+        <svg viewBox="0 0 1400 700" aria-hidden="true"><rect x="417" y="330" width="132" height="105" rx="8" fill="none" stroke="#FFD34D" stroke-width="5"/></svg>
+      </div>
+      <div class="demo__card">
+        <p class="demo__q"><span>Q</span>Give the CATAMI label and condition of the boxed coral.</p>
+        <p class="demo__a demo__a--ours"><span class="demo__who">BenthicSage</span><span class="demo__v">Biota › Cnidaria › Corals › Stony corals › <b>Massive</b> · <b class="hot">bleached</b></span><span class="mark mark--ok">✓</span></p>
+        <p class="demo__a"><span class="demo__who">Zero-shot</span><span class="demo__v">Biota › Scleractinia › Acropora … <em>not a CATAMI path</em></span><span class="mark mark--bad">✕</span></p>
+      </div>
+      <figcaption>A Coral health test question. <a href="#tasks">Explore all six tasks</a> · <a href="static/img/dataset_overview.webp" data-zoom>Paper overview figure</a></figcaption>
     </figure>
   </div>
 </section>
@@ -99,22 +109,51 @@
   </div>
 </section>
 
-<div id="stages">
-
-<section class="section section--gap section--alt" id="benchmark" aria-labelledby="s1">
-  <div class="container stage">
-    <div class="head">
-      <h2 id="s1">1. Six sources, one CATAMI vocabulary</h2>
-      <p>Five public datasets (BenthicNet, CoralVQA, Coralscapes, DeepFish and NOAA coral bleaching patches) and our ReefVitals collection are mapped to CATAMI v1.4. ReefVitals adds crown-of-thorns starfish survey videos, close-up photographs of coral disease and routine expert point annotations. Our marine scientists reviewed every mapping.</p>
+<section class="section section--gap section--alt" id="tasks" aria-labelledby="tasks-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="tasks-h">Six monitoring tasks, one CATAMI vocabulary</h2>
+      <p>The tasks stand for routine survey work in three themes. Every answer is a CATAMI label path, so results from different surveys stay comparable. Pick a task to see a test question, the expert reference and how a model answers before and after training.</p>
     </div>
-    <figure class="plate">
-      <a class="plate__frame" href="static/img/method_overview.webp" aria-label="Open the construction figure at full size"><img src="static/img/method_overview.webp" alt="Construction pipeline from source datasets through CATAMI mapping, cleaning and scene-isolated splits to task construction and evaluation" width="2165" height="2468" loading="lazy"></a>
-      <figcaption><b>Construction and evaluation.</b> Source datasets, CATAMI mapping, cleaning, scene-isolated splits, task construction and the evaluation protocol.</figcaption>
+    <div class="tx" id="tx">
+      <div class="tx__tabs" role="tablist" aria-label="Tasks"></div>
+      <div class="tx__panel">
+        <figure class="tx__media"><div class="tx__stage"></div><figcaption class="tx__src"></figcaption></figure>
+        <div class="tx__info">
+          <div class="tx__top">
+            <h3 class="tx__name"></h3>
+            <div class="seg" role="group" aria-label="Which case"><button type="button" data-mode="fixed">Training fixes it</button><button type="button" data-mode="hard">Still hard</button></div>
+          </div>
+          <p class="tx__kicker">Question</p>
+          <p class="tx__q"></p>
+          <div class="tx__ans"></div>
+          <p class="tx__note"></p>
+          <p class="tx__foot">Scored by <span class="tx__metrics"></span>. Answers from Qwen3.5-9B zero-shot and after training.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--gap" id="benchmark" aria-labelledby="bench-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="bench-h">Six sources, built without leaks</h2>
+      <p>Five public datasets (BenthicNet, CoralVQA, Coralscapes, DeepFish and NOAA coral bleaching patches) and our ReefVitals collection are mapped to CATAMI v1.4, and our marine scientists reviewed every mapping. No survey site, video or sampling day appears in two splits.</p>
+    </div>
+    <div class="cards3">
+      <div class="card card--wide"><h3 class="card__t">Test questions per task</h3><div id="comp-tasks" class="sbars"></div></div>
+      <div class="card"><h3 class="card__t">Questions per split</h3><div id="comp-splits" class="donut-wrap"></div></div>
+      <div class="card"><h3 class="card__t">Depth of test answers in CATAMI</h3><div id="comp-depth" class="vbars"></div></div>
+    </div>
+    <figure class="plate plate--full">
+      <a class="plate__frame" href="static/img/method_overview.webp" data-zoom aria-label="Enlarge the construction figure"><img src="static/img/method_overview.webp" alt="Construction pipeline from source datasets through CATAMI mapping, cleaning and scene-isolated splits to task construction and evaluation" width="2165" height="2468" loading="lazy"></a>
+      <figcaption><b>How the benchmark is built.</b> Source datasets, CATAMI mapping, cleaning, scene-isolated splits, task construction and the evaluation protocol. Click to enlarge.</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="section section--gap" id="reefvitals" aria-labelledby="rv-h">
+<section class="section section--gap section--alt" id="reefvitals" aria-labelledby="rv-h">
   <div class="container rv">
     <div class="head rv__head">
       <h2 id="rv-h">ReefVitals: our own expert-annotated imagery</h2>
@@ -146,76 +185,69 @@
   </div>
 </section>
 
-<section class="section section--gap section--alt" id="construction" aria-labelledby="s2">
-  <div class="container stage stage--wide">
-    <div class="head">
-      <h2 id="s2">2. Built without leaks, scored strictly</h2>
-      <p>No survey site, video or sampling day appears in two splits. Every answer is scored by strict CATAMI path matching, and differences between systems carry paired bootstrap intervals.</p>
+<section class="section section--gap" id="evaluation" aria-labelledby="eval-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="eval-h">Scored strictly, against fair baselines</h2>
+      <p>Every answer is scored by strict CATAMI path matching, and differences between systems carry paired bootstrap intervals. Zero-shot models get three chances: a plain request, the CATAMI label list, and the list with one text example.</p>
     </div>
-    <div class="pair">
-      <div class="table-scroll" tabindex="0" role="region" aria-label="The six tasks">
-        <table class="ledger">
-          <thead><tr><th scope="col">Task</th><th scope="col">What the model answers</th><th scope="col">Metrics</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Habitat identification<br><span class="theme">Seabed cover</span></th><td>CATAMI major group covering most of the seabed</td><td>Accuracy, macro-F1</td></tr>
-            <tr><th scope="row">Benthic cover<br><span class="theme">Seabed cover</span></th><td>CATAMI label path at each numbered point</td><td>Category cover and growth form accuracy, macro-F1</td></tr>
-            <tr><th scope="row">Organism occurrence<br><span class="theme">Occurrence and abundance</span></th><td>Whether a CATAMI class, including every class below it, is present</td><td>Balanced accuracy, macro-F1</td></tr>
-            <tr><th scope="row">Fauna detection<br><span class="theme">Occurrence and abundance</span></th><td>Box and count every individual of a CATAMI animal class</td><td>F1 at IoU 0.5, count MAE</td></tr>
-            <tr><th scope="row">Coral health<br><span class="theme">Coral status</span></th><td>CATAMI path and health state of a coral at a point, in a box or in a close-up</td><td>Health-state macro-F1, form accuracy</td></tr>
-            <tr><th scope="row">Coral identification<br><span class="theme">Coral status</span></th><td>Genus of the coral at a named position</td><td>Accuracy, macro-F1</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <figure class="plate">
-        <a class="plate__frame" href="static/img/evaluation_settings.webp" aria-label="Open the evaluation settings figure at full size"><img src="static/img/evaluation_settings.webp" alt="Matrix of the inputs each evaluation setting receives" width="2167" height="1067" loading="lazy"></a>
-        <figcaption><b>Evaluation settings.</b> Two image-free baselines; zero-shot models with plain prompts (Z0), with the CATAMI label list (Z1) or with the list plus one text example per task (Z2); and BenthicSage models trained with LoRA.</figcaption>
-      </figure>
+    <div class="table-scroll card" tabindex="0" role="region" aria-label="Evaluation settings">
+      <table class="mx">
+        <thead><tr><th scope="col">Setting</th><th scope="col">Image</th><th scope="col">Question</th><th scope="col">CATAMI label list</th><th scope="col">Text example</th><th scope="col">Weights</th></tr></thead>
+        <tbody><tr class=""><th scope="row"><b>Random</b> <span>random answer</span></th><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td></tr><tr class=""><th scope="row"><b>Question only</b> <span>most common answer</span></th><td><span class="no" aria-label="no">–</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td></tr><tr class="mx__z"><th scope="row"><b>Z0</b> <span>plain request</span></th><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="w w--frozen">frozen</span></td></tr><tr class=""><th scope="row"><b>Z1</b> <span>+ label list</span></th><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="w w--frozen">frozen</span></td></tr><tr class=""><th scope="row"><b>Z2</b> <span>+ label list, example</span></th><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="w w--frozen">frozen</span></td></tr><tr class="mx__ours"><th scope="row"><b>BenthicSage</b> <span>after training</span></th><td><span class="yes" aria-label="yes">✓</span></td><td><span class="yes" aria-label="yes">✓</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="no" aria-label="no">–</span></td><td><span class="w w--lora">LoRA</span></td></tr></tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<section class="section section--gap" id="results" aria-labelledby="s3">
-  <div class="container stage stage--wide">
-    <div class="head">
-      <h2 id="s3">3. One model for six tasks</h2>
+<section class="section section--gap section--alt" id="results" aria-labelledby="res-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="res-h">One model for six tasks</h2>
       <p>Four open-weight models, 4B to 27B, are trained with one shared LoRA recipe. Label prompts alone fall short: proprietary models trail BenthicSage by 14 to 51 percentage points on benthic cover, habitat identification and coral health.</p>
     </div>
-    <figure class="plate">
-      <a class="plate__frame" href="static/img/overall_results.webp" aria-label="Open the results figure at full size"><img src="static/img/overall_results.webp" alt="Score table and bar charts for every system on all six tasks, and the gain from training" width="2165" height="2283" loading="lazy"></a>
-      <figcaption><b>Zero-shot and trained performance.</b> Every metric for image-free baselines, open-weight and proprietary models prompted zero-shot (Z0), and the four BenthicSage models; the main metric of each task with 95% bootstrap intervals; and the gain from training over zero-shot prompting.</figcaption>
-    </figure>
+    <div class="res card" id="res">
+      <div class="res__tabs" role="group" aria-label="Task"></div>
+      <div class="res__bar"><p class="res__lead"></p><div class="seg res__metric" role="group" aria-label="Metric"><button type="button" data-second="0"></button><button type="button" data-second="1"></button></div></div>
+      <div class="res__chart"></div>
+      <p class="res__note"></p>
+    </div>
+    <p class="more"><a href="static/img/overall_results.webp" data-zoom>Paper results figure</a></p>
   </div>
 </section>
 
-<section class="section section--gap section--alt" id="monitoring" aria-labelledby="s4">
-  <div class="container stage stage--flip">
-    <div class="head">
-      <h2 id="s4">4. From points to site cover</h2>
+<section class="section section--gap" id="monitoring" aria-labelledby="mon-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="mon-h">From points to site cover</h2>
       <p>Summed over 364 test sites, predicted cover tracks reference cover for seven of eight CATAMI major groups, the level routine reef-health reporting uses. One compact model performs comparably to six task-specific models at 20 to 120 times lower cost than proprietary models.</p>
     </div>
-    <figure class="plate">
-      <a class="plate__frame" href="static/img/monitoring.webp" aria-label="Open the monitoring figure at full size"><img src="static/img/monitoring.webp" alt="Reference against predicted cover for eight CATAMI major groups, inference cost and accuracy by ocean region" width="2165" height="2346" loading="lazy"></a>
-      <figcaption><b>From points to monitoring records.</b> Reference against predicted cover for eight CATAMI major groups at all 364 test sites, inference cost and speed against proprietary models, and accuracy by ocean region.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="section section--gap" id="limits" aria-labelledby="s5">
-  <div class="container stage stage--wide">
-    <div class="head">
-      <h2 id="s5">5. Where it still misses</h2>
-      <p>Rare growth forms, small or crowded fauna and partly bleached corals remain hard, so the benchmark is far from saturated at fine taxonomic depth.</p>
+    <div class="mon">
+      <div class="card">
+        <h3 class="card__t">Site-level cover, predicted against reference</h3>
+        <p class="card__s">Each dot is one test site (Qwen3.5-9B BenthicSage); the dashed line is perfect agreement.</p>
+        <div id="cover-grid" class="cover-grid"></div>
+      </div>
+      <div class="mon__side">
+        <div class="card"><h3 class="card__t">Cost per 1,000 images</h3><p class="card__s">Trained models on one H100; proprietary models at API prices. Log scale.</p><div id="cost" class="rlist"></div></div>
+        <div class="card"><h3 class="card__t">Category accuracy by region</h3><p class="card__s">Benthic cover, with 95% intervals over sites.</p><div id="regions" class="rlist"></div></div>
+      </div>
     </div>
-    <figure class="plate">
-      <a class="plate__frame" href="static/img/case_studies.webp" aria-label="Open the case studies figure at full size"><img src="static/img/case_studies.webp" alt="Two test cases per task, one that training fixes and one that stays wrong" width="2165" height="1570" loading="lazy"></a>
-      <figcaption><b>Representative test cases.</b> For each task, one case that training fixes and one that remains wrong.</figcaption>
-    </figure>
+    <p class="more"><a href="static/img/monitoring.webp" data-zoom>Paper monitoring figure</a></p>
   </div>
 </section>
 
-</div>
+<section class="section section--gap section--alt" id="limits" aria-labelledby="lim-h">
+  <div class="container wrap">
+    <div class="head head--wide">
+      <h2 id="lim-h">Where it still misses</h2>
+      <p>Rare growth forms, small or crowded fauna and partly bleached corals remain hard, so the benchmark is far from saturated at fine taxonomic depth. Open any case in the task explorer.</p>
+    </div>
+    <div class="misses"><a class="miss" href="#tasks" data-open-task="habitat" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/habitat_hard.webp" width="512" height="512" alt="" loading="lazy"></span><span class="miss__t">Habitat identification</span><span class="miss__q">“Which CATAMI major group covers most of the seabed in this image?”</span><span class="miss__n">BenthicSage Cnidaria (salient object), zero-shot hard substrate.</span></a><a class="miss" href="#tasks" data-open-task="point_label" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/point_label_hard.webp" width="512" height="683" alt="" loading="lazy"></span><span class="miss__t">Benthic cover</span><span class="miss__q">“Identify the seabed at each numbered point in this image.”</span><span class="miss__n">BenthicSage right on one of five points (calls the ascidian canopy kelp and the filamentous algae a sponge); zero-shot calls every point sand.</span></a><a class="miss" href="#tasks" data-open-task="presence" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/presence_hard.webp" width="1400" height="700" alt="" loading="lazy"></span><span class="miss__t">Organism occurrence</span><span class="miss__q">“Is there any CATAMI "Physical > Substrate > Consolidated (hard)" in this image, including every class below it?”</span><span class="miss__n">Both say yes.</span></a><a class="miss" href="#tasks" data-open-task="locate_count" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/locate_count_hard.webp" width="1400" height="700" alt="" loading="lazy"></span><span class="miss__t">Fauna detection</span><span class="miss__q">“Find every individual of CATAMI "Biota > Molluscs > Bivalves" in this image.”</span><span class="miss__n">Both find none.</span></a><a class="miss" href="#tasks" data-open-task="coral_state" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/coral_state_hard.webp" width="1400" height="700" alt="" loading="lazy"></span><span class="miss__t">Coral health</span><span class="miss__q">“Look at the coral inside the box [0, 0, 1000, 995]. Give its CATAMI label and its condition (alive, bleached, dead, skeletal eroding band, brown band disease or predation).”</span><span class="miss__n">BenthicSage says skeletal eroding band at Stony corals; zero-shot gets bleached but answers an invalid path (Anthozoa > Scleractinia).</span></a><a class="miss" href="#tasks" data-open-task="coral_qa" data-open-mode="hard"><span class="miss__img"><img src="static/img/tasks/coral_qa_hard.webp" width="1031" height="1031" alt="" loading="lazy"></span><span class="miss__t">Coral identification</span><span class="miss__q">“Which coral genus is located in the upper left corner of the image?”</span><span class="miss__n">Both say Porites.</span></a></div>
+  </div>
+</section>
 
-<section class="section section--gap section--alt" id="resources" aria-labelledby="releases-h">
+<section class="section section--gap" id="resources" aria-labelledby="releases-h">
   <div class="container">
     <div class="head">
       <h2 id="releases-h">Code, data and weights</h2>
@@ -272,6 +304,7 @@
 </footer>
 
 <script src="static/caustics.js" defer></script>
+<script src="static/site.js" defer></script>
 <script>
   function copyBib() {
     var pre = document.getElementById('bib');
