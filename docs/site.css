@@ -456,3 +456,20 @@ a[data-zoom] { cursor: zoom-in; }
 .rv__adds b { color: var(--color-ink); margin-right: 4px; }
 
 #reefvitals .rv__head { align-items: start; }
+
+/* world map */
+.mapcard { display: grid; gap: var(--space-md); }
+.mapcard__head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-lg); align-items: baseline; }
+.mapcard__head .card__s { margin: 0; }
+.wm { width: 100%; height: auto; display: block; }
+.wm__sea { fill: #EEF5FA; }
+.wm__land { fill: #D9DEE3; stroke: #C5CCD3; stroke-width: .6; }
+.wm__pt { fill-opacity: .78; stroke-width: 1; }
+.wm__pt--approx { fill-opacity: .18; stroke-width: 1.6; stroke-dasharray: 3 2.5; }
+.wm__pt:hover { fill-opacity: 1; stroke: var(--color-ink); }
+.wm__key { fill: none; stroke: #6B7782; stroke-width: 1; }
+.wm__keyt { font: 11px var(--font-body); fill: var(--color-muted); }
+.mapkey { gap: 6px 16px; }
+.mapkey small { color: var(--color-muted); margin-left: 2px; }
+.sw--dash { background: transparent; box-shadow: none; border: 1.5px dashed #6B7782; width: 11px; height: 11px; }
+@media (max-width: 60rem) { .mapcard__head { grid-template-columns: minmax(0, 1fr); } }

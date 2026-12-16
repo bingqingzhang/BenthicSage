@@ -151,6 +151,14 @@
       <a class="plate__frame" href="static/img/method_overview.webp" data-zoom aria-label="Enlarge the construction figure"><img src="static/img/method_overview.webp" alt="Construction pipeline from source datasets through CATAMI mapping, cleaning and scene-isolated splits to task construction and evaluation" width="2165" height="2468" loading="lazy"></a>
       <figcaption><b>How the benchmark is built.</b> Source datasets, CATAMI mapping, cleaning, scene-isolated splits, task construction and the evaluation protocol. Click to enlarge.</figcaption>
     </figure>
+    <div class="card mapcard">
+      <div class="mapcard__head">
+        <h3 class="card__t">Where the 38,146 images come from</h3>
+        <p class="card__s">Each circle is a survey, island or documented region, sized by the images it contributes to the benchmark tasks and coloured by source. BenthicNet and CoralVQA circles sit at survey centroids, so a widely spread survey can plot between its sites. Dashed circles are approximate: the source gives only an island or region. Hover a circle for details.</p>
+      </div>
+      <div id="worldmap" class="worldmap"></div>
+      <ul class="key mapkey" id="mapkey"></ul>
+    </div>
   </div>
 </section>
 

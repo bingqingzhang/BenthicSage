@@ -300,6 +300,42 @@
     rvLegend(R);
   }
 
+
+  /* ---------- world map of the benchmark images ---------- */
+  function worldMap(D) {
+    const M = D.map, box = $("#worldmap");
+    if (!M || !box) return;
+    const SRC = { BenthicNet: "#003092", CoralVQA: "#8F93D1", Coralscapes: "#00879E", DeepFish: "#5FC9CF", NOAA: "#B03A6F", ReefVitals: "#F2B705" };
+    const k = M.w / (M.x1 - M.x0);
+    const X = (lon) => ((lon < M.x0 ? lon + 360 : lon) - M.x0) * k, Y = (lat) => (M.lat1 - lat) * k;
+    const svg = el("svg:svg", { viewBox: `0 0 ${M.w} ${M.h}`, class: "wm", role: "img", "aria-label": "World map of Benthic-VLBench image locations by source" });
+    svg.append(el("svg:rect", { x: 0, y: 0, width: M.w, height: M.h, rx: 10, class: "wm__sea" }));
+    svg.append(el("svg:path", { d: M.land, class: "wm__land" }));
+    const max = Math.max(...M.points.map((p) => p.n)), R = (n) => 2.2 + 17 * Math.sqrt(n / max);
+    M.points.slice().sort((a, b) => b.n - a.n).forEach((p) => {
+      const c = SRC[p.src] || "#888";
+      const g = el("svg:circle", { cx: X(p.lon), cy: Y(p.lat), r: p.approx ? Math.max(R(p.n), 6) : R(p.n), class: "wm__pt" + (p.approx ? " wm__pt--approx" : ""),
+        fill: c, stroke: p.approx ? c : "#fff" });
+      g.dataset.tip = p.name;
+      g.dataset.grp = `${p.src} · ${p.n.toLocaleString("en-US")} image${p.n === 1 ? "" : "s"}${p.approx ? " · approximate location" : ""}`;
+      g.classList.add("rvp__pt");
+      svg.append(g);
+    });
+    // size key
+    const ky = M.h - 22;
+    [[100, "100"], [1000, "1k"], [5000, "5k images"]].forEach(([n, lab], i) => {
+      const x = 28 + i * 70;
+      svg.append(el("svg:circle", { cx: x, cy: ky, r: R(n), class: "wm__key" }));
+      svg.append(el("svg:text", { x: x + R(n) + 4, y: ky + 4, class: "wm__keyt", text: lab }));
+    });
+    box.append(svg);
+    const tot = {};
+    M.points.forEach((p) => { tot[p.src] = (tot[p.src] || 0) + p.n; });
+    const key = $("#mapkey");
+    Object.keys(SRC).forEach((s) => key.append(el("li", {}, [el("i", { class: "sw", style: `--c:${SRC[s]}` }), `${s}${s === "ReefVitals" ? " (ours)" : ""} `, el("small", { text: (tot[s] || 0).toLocaleString("en-US") })])));
+    key.append(el("li", {}, [el("i", { class: "sw sw--dash" }), "approximate location"]));
+  }
+
   /* ---------- lightbox ---------- */
   function lightbox() {
     const dlg = el("dialog", { class: "lb", "aria-label": "Enlarged image" }, [el("button", { class: "lb__x", type: "button", "aria-label": "Close", text: "×" }), el("div", { class: "lb__wrap" }, el("img", { alt: "" }))]);
@@ -322,6 +358,6 @@
   }
 
   lightbox();
-  fetch("static/data/site.json").then((r) => r.json()).then((D) => { explorer(D); composition(D); results(D); monitoring(D); rvPoints(D); })
+  fetch("static/data/site.json").then((r) => r.json()).then((D) => { explorer(D); composition(D); results(D); monitoring(D); rvPoints(D); worldMap(D); })
     .catch((e) => console.error("site data", e));
 })();
