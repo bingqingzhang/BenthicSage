@@ -1,5 +1,13 @@
 # BenthicSage and Benthic-VLBench
 
+<p>
+<a href="https://arxiv.org/abs/2612.23650"><img src="https://img.shields.io/badge/arXiv-2612.23650-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
+<a href="https://bingqingzhang.github.io/BenthicSage/"><img src="https://img.shields.io/badge/Project-Page-1f6fa3?logo=googlechrome&logoColor=white" alt="Project page"></a>
+<a href="https://github.com/bingqingzhang/BenthicSage"><img src="https://img.shields.io/badge/GitHub-Code-1f2328?logo=github&logoColor=white" alt="GitHub code"></a>
+<a href="https://huggingface.co/datasets/CSIRO-PhysicalAI/Benthic-VLBench"><img src="https://img.shields.io/badge/Dataset-Benthic--VLBench-ffcc4d?logo=huggingface&logoColor=black" alt="Hugging Face dataset"></a>
+<a href="https://huggingface.co/collections/CSIRO-PhysicalAI/benthicsage-6b1f75e509012bdd9f60c03d"><img src="https://img.shields.io/badge/Models-BenthicSage-ffcc4d?logo=huggingface&logoColor=black" alt="Hugging Face models"></a>
+</p>
+
 **Benthic-VLBench** is a CATAMI-aligned benchmark for benthic image analysis. It unites five public datasets and the
 expert-annotated ReefVitals imagery under the [CATAMI](https://catami.org/) v1.4 classification scheme, across six
 monitoring tasks and 38,146 site-isolated images. The imagery is predominantly Australian and spans tropical coral
