@@ -448,3 +448,11 @@ a[data-zoom] { cursor: zoom-in; }
 .rvp__ov.hl .rvp__pt { opacity: .12; }
 .rvp__ov.hl .rvp__pt.on { opacity: 1; }
 @media (max-width: 40rem) { .rvleg__g { grid-template-columns: minmax(0, 1fr); } .rvleg__pre { text-align: left; } }
+
+.rv__why { display: grid; gap: var(--space-sm); max-width: 66ch; }
+.rv__why p { margin: 0; color: var(--color-ink-2); }
+.rv__adds { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.rv__adds li { padding: 8px 12px; border-left: 3px solid #E8573C; background: var(--color-light); border-radius: 0 10px 10px 0; font-size: var(--text-sm); color: var(--color-ink-2); }
+.rv__adds b { color: var(--color-ink); margin-right: 4px; }
+
+#reefvitals .rv__head { align-items: start; }
