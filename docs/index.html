@@ -22,6 +22,7 @@
       <a class="wordmark" href="#top" aria-label="BenthicSage, back to top">BenthicSage</a>
       <ul>
         <li class="wide"><a href="#stages">How it works</a></li>
+        <li class="wide"><a href="#reefvitals">ReefVitals</a></li>
         <li class="wide"><a href="#resources">Downloads</a></li>
         <li class="keep"><a href="#citation">Cite</a></li>
         <li class="keep"><a href="https://github.com/bingqingzhang/BenthicSage">Code</a></li>
@@ -113,7 +114,39 @@
   </div>
 </section>
 
-<section class="section section--gap" id="construction" aria-labelledby="s2">
+<section class="section section--gap" id="reefvitals" aria-labelledby="rv-h">
+  <div class="container rv">
+    <div class="head rv__head">
+      <h2 id="rv-h">ReefVitals: our own expert-annotated imagery</h2>
+      <p>ReefVitals is the in-house source of Benthic-VLBench. Marine scientists on the author team annotated it the way they annotate routine surveys, so it reflects how monitoring data are labelled in practice.</p>
+    </div>
+    <article class="rv__group">
+      <div class="rv__text">
+        <h3>Crown-of-thorns starfish surveys</h3>
+        <p>1,960 frames from survey videos provided by CSIRO and AIMS, with a box around every starfish and every feeding scar.</p>
+        <ul class="key"><li><i class="sw sw--box" style="--c:#F59228"></i>Crown-of-thorns starfish</li><li><i class="sw sw--box" style="--c:#fff"></i>Feeding scar</li></ul>
+      </div>
+      <div class="rv__grid rv__grid--3"><figure><a href="static/img/reefvitals/cots_1.webp"><img src="static/img/reefvitals/cots_1.webp" alt="Survey video frame with boxes around crown-of-thorns starfish and feeding scars" width="1400" height="788" loading="lazy"></a></figure><figure><a href="static/img/reefvitals/cots_2.webp"><img src="static/img/reefvitals/cots_2.webp" alt="Survey video frame with boxes around crown-of-thorns starfish and feeding scars" width="1400" height="788" loading="lazy"></a></figure><figure><a href="static/img/reefvitals/cots_3.webp"><img src="static/img/reefvitals/cots_3.webp" alt="Survey video frame with boxes around crown-of-thorns starfish and feeding scars" width="1400" height="788" loading="lazy"></a></figure></div>
+    </article>
+    <article class="rv__group">
+      <div class="rv__text">
+        <h3>Coral disease in Thai waters</h3>
+        <p>247 close-up photographs from Thai reefs, contributed by our co-authors at Prince of Songkla University. Each is labelled with the coral’s CATAMI growth form and its disease.</p>
+      </div>
+      <div class="rv__grid rv__grid--4"><figure><a href="static/img/reefvitals/disease_1.webp"><img src="static/img/reefvitals/disease_1.webp" alt="Close-up of a skeletal eroding band · encrusting coral" width="1000" height="750" loading="lazy"></a><figcaption>Skeletal eroding band · Encrusting</figcaption></figure><figure><a href="static/img/reefvitals/disease_2.webp"><img src="static/img/reefvitals/disease_2.webp" alt="Close-up of a brown band disease · branching coral" width="1000" height="750" loading="lazy"></a><figcaption>Brown band disease · Branching</figcaption></figure><figure><a href="static/img/reefvitals/disease_3.webp"><img src="static/img/reefvitals/disease_3.webp" alt="Close-up of a skeletal eroding band · massive coral" width="1000" height="750" loading="lazy"></a><figcaption>Skeletal eroding band · Massive</figcaption></figure><figure><a href="static/img/reefvitals/disease_4.webp"><img src="static/img/reefvitals/disease_4.webp" alt="Close-up of a brown band disease · bottlebrush coral" width="1000" height="750" loading="lazy"></a><figcaption>Brown band disease · Bottlebrush</figcaption></figure></div>
+    </article>
+    <article class="rv__group">
+      <div class="rv__text">
+        <h3>Expert point annotations</h3>
+        <p>56 survey frames with up to 200 points each, 6,636 points in all. Every point carries a CATAMI label, and coral points also carry a health state.</p>
+        <ul class="key"><li><i class="sw" style="--c:#34D378"></i>Live coral</li><li><i class="sw" style="--c:#D6D6D6"></i>Dead coral</li><li><i class="sw" style="--c:#EF473A"></i>Starfish feeding scar</li><li><i class="sw sw--ring"></i>Other benthos</li></ul>
+      </div>
+      <div class="rv__grid rv__grid--3"><figure><a href="static/img/reefvitals/points_1.webp"><img src="static/img/reefvitals/points_1.webp" alt="Survey frame with expert points coloured by coral health state" width="1400" height="801" loading="lazy"></a></figure><figure><a href="static/img/reefvitals/points_2.webp"><img src="static/img/reefvitals/points_2.webp" alt="Survey frame with expert points coloured by coral health state" width="1400" height="801" loading="lazy"></a></figure><figure><a href="static/img/reefvitals/points_3.webp"><img src="static/img/reefvitals/points_3.webp" alt="Survey frame with expert points coloured by coral health state" width="1400" height="801" loading="lazy"></a></figure></div>
+    </article>
+  </div>
+</section>
+
+<section class="section section--gap section--alt" id="construction" aria-labelledby="s2">
   <div class="container stage stage--wide">
     <div class="head">
       <h2 id="s2">2. Built without leaks, scored strictly</h2>
@@ -141,7 +174,7 @@
   </div>
 </section>
 
-<section class="section section--gap section--alt" id="results" aria-labelledby="s3">
+<section class="section section--gap" id="results" aria-labelledby="s3">
   <div class="container stage stage--wide">
     <div class="head">
       <h2 id="s3">3. One model for six tasks</h2>
@@ -154,7 +187,7 @@
   </div>
 </section>
 
-<section class="section section--gap" id="monitoring" aria-labelledby="s4">
+<section class="section section--gap section--alt" id="monitoring" aria-labelledby="s4">
   <div class="container stage stage--flip">
     <div class="head">
       <h2 id="s4">4. From points to site cover</h2>
@@ -167,7 +200,7 @@
   </div>
 </section>
 
-<section class="section section--gap section--alt" id="limits" aria-labelledby="s5">
+<section class="section section--gap" id="limits" aria-labelledby="s5">
   <div class="container stage stage--wide">
     <div class="head">
       <h2 id="s5">5. Where it still misses</h2>
@@ -182,7 +215,7 @@
 
 </div>
 
-<section class="section section--gap" id="resources" aria-labelledby="releases-h">
+<section class="section section--gap section--alt" id="resources" aria-labelledby="releases-h">
   <div class="container">
     <div class="head">
       <h2 id="releases-h">Code, data and weights</h2>
@@ -235,9 +268,6 @@
       <li><a href="https://huggingface.co/datasets/CSIRO-PhysicalAI/Benthic-VLBench">Benthic-VLBench on Hugging Face</a></li>
       <li><a href="https://huggingface.co/collections/CSIRO-PhysicalAI/benthicsage-6b1f75e509012bdd9f60c03d">BenthicSage collection</a></li>
     </ul>
-    <div class="colophon">
-      <p>We thank CSIRO and the Australian Institute of Marine Science for the crown-of-thorns starfish survey videos, and CSIRO for computing on the Virga cluster. Supported by the Great Barrier Reef Foundation, CSIRO, the Office of the Ministry of Higher Education, Science, Research and Innovation, Thailand, and the Australian Research Council. CATAMI stands for Collaborative and Automated Tools for Analysis of Marine Imagery.</p>
-    </div>
   </div>
 </footer>
 
