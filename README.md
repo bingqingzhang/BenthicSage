@@ -9,7 +9,7 @@ models trained on it.
 This repository builds the benchmark, trains and serves the models, scores predictions, and reproduces the result
 tables of the paper with paired bootstrap intervals and Holm-corrected P values.
 
-Paper: *CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis* (link to follow)
+Paper: [*CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis*](https://arxiv.org/abs/2612.23650) (arXiv:2612.23650)
 
 Project page: https://bingqingzhang.github.io/BenthicSage/
 
@@ -179,4 +179,16 @@ tests/           pytest; tests on the built benchmark run when BENTHIC_VLBENCH_R
 
 ## Citation
 
-Citation details will be added once the paper is available.
+If you use Benthic-VLBench or BenthicSage, please cite:
+
+```bibtex
+@misc{zhang2026catamialignedbenchmarkvisionlanguagefoundation,
+      title={CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis},
+      author={Bingqing Zhang and Yang Li and Brano Kusy and Russ Babcock and Andy Steven and Joey Crosswell and Sutinee Sinutok and Ponlachart Chotikarn and Mathinee Yucharoen and Xue Li and Sen Wang and Jiajun Liu},
+      year={2026},
+      eprint={2612.23650},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.23650},
+}
+```
