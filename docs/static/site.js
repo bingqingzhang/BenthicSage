@@ -233,23 +233,70 @@
     ])));
   }
 
+
+  /* ---------- ReefVitals expert points: CATAMI class colour, state marker, hover path ---------- */
+  function rvOverlay(R, i, big) {
+    const f = R.frames[i], col = Object.fromEntries(R.groups.map((g) => [g.key, g.color]));
+    const lab = Object.fromEntries(R.groups.map((g) => [g.key, g.label]));
+    const r = (big ? 0.0062 : 0.0095) * f.w, sx = f.w / 1000, sy = f.h / 1000;
+    const svg = el("svg:svg", { viewBox: `0 0 ${f.w} ${f.h}`, class: "rvp__ov" });
+    f.points.forEach((p) => {
+      const g = el("svg:g", { class: "rvp__pt", transform: `translate(${p.x * sx},${p.y * sy})` });
+      const c = col[p.g];
+      if (p.s === "predation") g.append(el("svg:circle", { r: r * 1.75, fill: "none", stroke: "#FF3B30", "stroke-width": r * 0.55 }));
+      if (p.s === "dead") g.append(el("svg:circle", { r: r * 0.85, fill: "rgba(0,0,0,.25)", stroke: c, "stroke-width": r * 0.55 }));
+      else g.append(el("svg:circle", { r, fill: c, stroke: "rgba(0,0,0,.55)", "stroke-width": r * 0.22 }));
+      g.append(el("svg:circle", { r: r * 2.2, fill: "transparent" })); // larger hover target
+      g.dataset.tip = `${p.p}${p.s ? " · " + (p.s === "predation" ? "starfish feeding scar" : p.s) : ""}`;
+      g.dataset.grp = lab[p.g];
+      svg.append(g);
+    });
+    return svg;
+  }
+  function rvPoints(D) {
+    const R = D.rv_points;
+    if (!R) return;
+    const tip = el("div", { class: "rvp__tip", role: "tooltip" });
+    document.body.append(tip);
+    window.__rvTip = tip;
+    const show = (e) => {
+      const g = e.target.closest(".rvp__pt");
+      if (!g) { tip.style.opacity = 0; return; }
+      tip.innerHTML = `<b>${esc(g.dataset.tip)}</b><span>${esc(g.dataset.grp)}</span>`;
+      tip.style.opacity = 1;
+      const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8), y = e.clientY + 16;
+      tip.style.transform = `translate(${x}px, ${y}px)`;
+    };
+    document.addEventListener("pointermove", show);
+    $$(".rvp[data-rvp]").forEach((fig) => {
+      const a = $("a", fig);
+      a.append(rvOverlay(R, +fig.dataset.rvp, false));
+    });
+    window.__rvp = (i) => rvOverlay(R, i, true);
+  }
+
   /* ---------- lightbox ---------- */
   function lightbox() {
-    const dlg = el("dialog", { class: "lb", "aria-label": "Enlarged image" }, [el("button", { class: "lb__x", type: "button", "aria-label": "Close", text: "×" }), el("img", { alt: "" })]);
+    const dlg = el("dialog", { class: "lb", "aria-label": "Enlarged image" }, [el("button", { class: "lb__x", type: "button", "aria-label": "Close", text: "×" }), el("div", { class: "lb__wrap" }, el("img", { alt: "" }))]);
     document.body.append(dlg);
     const close = () => dlg.close();
+    dlg.addEventListener("close", () => { if (window.__rvTip) { window.__rvTip.style.opacity = 0; document.body.append(window.__rvTip); } });
     $(".lb__x", dlg).addEventListener("click", close);
     dlg.addEventListener("click", (e) => { if (e.target === dlg) close(); });
     document.addEventListener("click", (e) => {
-      const a = e.target.closest("a[data-zoom]");
+      const a = e.target.closest("a[data-zoom], a[data-zoom-rvp]");
       if (!a) return;
       e.preventDefault();
       const img = $("img", dlg); img.src = a.getAttribute("href"); img.alt = ($("img", a) || {}).alt || "";
+      const old = $(".rvp__ov", dlg); if (old) old.remove();
+      dlg.classList.toggle("lb--pts", a.hasAttribute("data-zoom-rvp"));
+      if (a.hasAttribute("data-zoom-rvp") && window.__rvp) $(".lb__wrap", dlg).append(window.__rvp(+a.dataset.zoomRvp));
+      if (window.__rvTip) { window.__rvTip.style.opacity = 0; dlg.append(window.__rvTip); }
       dlg.showModal();
     });
   }
 
   lightbox();
-  fetch("static/data/site.json").then((r) => r.json()).then((D) => { explorer(D); composition(D); results(D); monitoring(D); })
+  fetch("static/data/site.json").then((r) => r.json()).then((D) => { explorer(D); composition(D); results(D); monitoring(D); rvPoints(D); })
     .catch((e) => console.error("site data", e));
 })();
