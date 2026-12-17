@@ -473,3 +473,15 @@ a[data-zoom] { cursor: zoom-in; }
 .mapkey small { color: var(--color-muted); margin-left: 2px; }
 .sw--dash { background: transparent; box-shadow: none; border: 1.5px dashed #6B7782; width: 11px; height: 11px; }
 @media (max-width: 60rem) { .mapcard__head { grid-template-columns: minmax(0, 1fr); } }
+
+/* image selection */
+.pick { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl); align-items: center; }
+.pick__text p { margin: 0; color: var(--color-ink-2); }
+.pick__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-md); }
+.pick__steps li { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px var(--space-sm); align-items: center; font-size: var(--text-sm); color: var(--color-ink-2); }
+.pick__steps b { font: 500 var(--text-lg)/1 var(--font-display); color: var(--color-ink); font-variant-numeric: tabular-nums; text-align: right; }
+.pick__steps li > span:last-child { grid-column: 2; }
+.pick__track { height: 16px; background: var(--color-paper-2); border-radius: 4px; overflow: hidden; }
+.pick__track i { display: block; height: 100%; border-radius: 4px; background: #8FA6C8; }
+.pick__final .pick__track i { background: #EF7722; }
+@media (max-width: 60rem) { .pick { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); } }

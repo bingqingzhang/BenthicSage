@@ -142,6 +142,17 @@
       <h2 id="bench-h">Six sources, built without leaks</h2>
       <p>Five public datasets (BenthicNet, CoralVQA, Coralscapes, DeepFish and NOAA coral bleaching patches) and our ReefVitals collection are mapped to CATAMI v1.4, and our marine scientists reviewed every mapping. No survey site, video or sampling day appears in two splits.</p>
     </div>
+    <div class="card pick" id="selection">
+      <div class="pick__text">
+        <h3 class="card__t">How we chose the 38,146 images</h3>
+        <p>We started from 92,321 image records that remained after cleaning each source, mapping its labels to CATAMI and separating survey scenes. We then removed images too dark to show the seafloor. From the rest, we kept images that support at least one task and capped common classes, so that abundant habitats do not dominate the benchmark.</p>
+      </div>
+      <ol class="pick__steps">
+        <li><b>92,321</b><span class="pick__track"><i style="width:100%"></i></span><span>Cleaned, CATAMI-mapped image records</span></li>
+        <li><b>91,137</b><span class="pick__track"><i style="width:98.7%"></i></span><span>After removing 1,184 dark images</span></li>
+        <li class="pick__final"><b>38,146</b><span class="pick__track"><i style="width:41.3%"></i></span><span>Unique images in Benthic-VLBench, after task checks and class balancing</span></li>
+      </ol>
+    </div>
     <div class="cards3">
       <div class="card card--wide"><h3 class="card__t">Test questions per task</h3><div id="comp-tasks" class="sbars"></div></div>
       <div class="card"><h3 class="card__t">Questions per split</h3><div id="comp-splits" class="donut-wrap"></div></div>
